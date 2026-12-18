@@ -2,6 +2,7 @@
   "season": 2026,
   "week": 15,
   "notified": [
+    "CHI@BUF|weather|gust|medium",
     "MIA@GB|weather|gust|medium"
   ]
 }
