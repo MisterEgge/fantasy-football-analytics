@@ -3,6 +3,7 @@
   "week": 15,
   "notified": [
     "CHI@BUF|weather|gust|medium",
-    "MIA@GB|weather|gust|medium"
+    "MIA@GB|weather|gust|medium",
+    "MIA@GB|weather|wind|medium"
   ]
 }
