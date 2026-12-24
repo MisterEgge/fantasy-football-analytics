@@ -1,0 +1,5654 @@
+{
+  "metadata": {
+    "season": 2026,
+    "target_week": 16,
+    "as_of": "2026-12-23",
+    "model_calibration": {
+      "volume_factor": 1.0,
+      "method": "uncalibrated_baseline",
+      "review_weeks": 5,
+      "graded_team_games": 148,
+      "reason": "Held-out week showed insufficient improvement",
+      "candidate_factor": 0.9862,
+      "validation_week": 15,
+      "baseline_validation_mae": 0.9716,
+      "adjusted_validation_mae": 0.9655
+    },
+    "data_max_game_date": "2026-12-21",
+    "data_origin": "nflverse play by play"
+  },
+  "teams": [
+    {
+      "team": "ARI",
+      "team_name": "Arizona Cardinals",
+      "games": 14,
+      "fg_attempts_pg": 2.142857142857143,
+      "fg_last3_pg": 2.0,
+      "fg_last5_pg": 1.6,
+      "fg_allowed_pg": 1.7857142857142858,
+      "fg_allowed_last3_pg": 2.0,
+      "rz_trips_pg": 3.642857142857143,
+      "rz_td_pct": 0.5098039215686274,
+      "rz_allowed_pg": 4.928571428571429,
+      "rz_td_allowed_pct": 0.6956521739130435,
+      "go_fg_range_pg": 0.5714285714285714,
+      "form": {
+        "kicker": "C.Ryland",
+        "weekly": [
+          {
+            "week": 1,
+            "points": 15.0,
+            "attempts": 5,
+            "fg_made": 4,
+            "xp_made": 2
+          },
+          {
+            "week": 2,
+            "points": 1.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 1
+          },
+          {
+            "week": 3,
+            "points": 14.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 3
+          },
+          {
+            "week": 4,
+            "points": 8.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 3
+          },
+          {
+            "week": 5,
+            "points": 2.0,
+            "attempts": 1,
+            "fg_made": 0,
+            "xp_made": 3
+          },
+          {
+            "week": 6,
+            "points": 19.0,
+            "attempts": 6,
+            "fg_made": 6,
+            "xp_made": 0
+          },
+          {
+            "week": 7,
+            "points": 11.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 1
+          },
+          {
+            "week": 8,
+            "points": 10.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 3
+          },
+          {
+            "week": 9,
+            "points": 3.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 0
+          },
+          {
+            "week": 10,
+            "points": 8.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 0
+          },
+          {
+            "week": 11,
+            "points": 1.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 1
+          },
+          {
+            "week": 12,
+            "points": 5.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 2
+          },
+          {
+            "week": 13,
+            "points": 16.0,
+            "attempts": 4,
+            "fg_made": 4,
+            "xp_made": 3
+          },
+          {
+            "week": 15,
+            "points": 1.0,
+            "attempts": 1,
+            "fg_made": 0,
+            "xp_made": 2
+          }
+        ],
+        "season_points": 114.0,
+        "season_ppg": 8.142857142857142,
+        "last3_ppg": 7.333333333333333,
+        "last5_ppg": 6.2,
+        "median_ppg": 8.0,
+        "robust_ppg": 8.142857142857142,
+        "low_rate": 0.35714285714285715,
+        "high_rate": 0.42857142857142855,
+        "peak_share": 0.16666666666666666,
+        "fg_made": 27,
+        "fg_attempts": 30,
+        "xp_made": 24,
+        "fg_buckets_made": {
+          "0-39": 16,
+          "40-49": 10,
+          "50+": 1
+        },
+        "fg_buckets_attempts": {
+          "0-39": 17,
+          "40-49": 10,
+          "50+": 3
+        }
+      },
+      "opponent": "NO",
+      "game_context": {
+        "weather": {
+          "status": "indoor",
+          "summary": "Indoor / roof closed",
+          "flags": []
+        },
+        "team_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "opponent_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "injury_data_error": "ValueError",
+        "venue": "Caesars Superdome",
+        "roof": "dome",
+        "game_date": "2026-12-27",
+        "weekday": "Sunday",
+        "kickoff_eastern": "13:00",
+        "neutral_site": false
+      },
+      "projected_fg_attempts": 2.14,
+      "projected_xp": 2.05,
+      "projected_points": 8.4,
+      "source": "transparent heuristic (not yet calibrated)",
+      "raw_projected_fg_attempts": 2.14,
+      "raw_projected_points": 8.4,
+      "opp_fg_allowed_pg": 2.2857142857142856,
+      "opp_rz_td_allowed_pct": 0.6176470588235294
+    },
+    {
+      "team": "ATL",
+      "team_name": "Atlanta Falcons",
+      "games": 14,
+      "fg_attempts_pg": 1.5714285714285714,
+      "fg_last3_pg": 0.6666666666666666,
+      "fg_last5_pg": 0.8,
+      "fg_allowed_pg": 1.7142857142857142,
+      "fg_allowed_last3_pg": 2.0,
+      "rz_trips_pg": 3.4285714285714284,
+      "rz_td_pct": 0.6041666666666666,
+      "rz_allowed_pg": 4.0,
+      "rz_td_allowed_pct": 0.6964285714285714,
+      "go_fg_range_pg": 0.9285714285714286,
+      "form": {
+        "kicker": "J.Moody",
+        "weekly": [
+          {
+            "week": 1,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 2,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 3,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 4,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 5,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 6,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 7,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 8,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 9,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 10,
+            "points": 7.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 1
+          },
+          {
+            "week": 12,
+            "points": 2.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 2
+          },
+          {
+            "week": 13,
+            "points": 5.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 1
+          },
+          {
+            "week": 14,
+            "points": 0.0,
+            "attempts": 1,
+            "fg_made": 0,
+            "xp_made": 1
+          },
+          {
+            "week": 15,
+            "points": 2.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 2
+          }
+        ],
+        "season_points": 16.0,
+        "season_ppg": 1.1428571428571428,
+        "last3_ppg": 2.3333333333333335,
+        "last5_ppg": 3.2,
+        "median_ppg": 0.0,
+        "robust_ppg": 1.0,
+        "low_rate": 0.8571428571428571,
+        "high_rate": 0.0,
+        "peak_share": 0.4375,
+        "fg_made": 3,
+        "fg_attempts": 4,
+        "xp_made": 7,
+        "fg_buckets_made": {
+          "0-39": 2,
+          "40-49": 1,
+          "50+": 0
+        },
+        "fg_buckets_attempts": {
+          "0-39": 3,
+          "40-49": 1,
+          "50+": 0
+        }
+      },
+      "opponent": "TB",
+      "game_context": {
+        "weather": {
+          "status": "roof_unknown",
+          "summary": "Roof state not verified",
+          "flags": []
+        },
+        "team_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "opponent_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "injury_data_error": "ValueError",
+        "venue": "Mercedes-Benz Stadium",
+        "roof": "nan",
+        "game_date": "2026-12-27",
+        "weekday": "Sunday",
+        "kickoff_eastern": "13:00",
+        "neutral_site": false
+      },
+      "projected_fg_attempts": 1.66,
+      "projected_xp": 0.96,
+      "projected_points": 5.64,
+      "source": "transparent heuristic (not yet calibrated)",
+      "raw_projected_fg_attempts": 1.66,
+      "raw_projected_points": 5.64,
+      "opp_fg_allowed_pg": 2.2857142857142856,
+      "opp_rz_td_allowed_pct": 0.6274509803921569
+    },
+    {
+      "team": "BAL",
+      "team_name": "Baltimore Ravens",
+      "games": 14,
+      "fg_attempts_pg": 2.0,
+      "fg_last3_pg": 2.3333333333333335,
+      "fg_last5_pg": 2.0,
+      "fg_allowed_pg": 2.4285714285714284,
+      "fg_allowed_last3_pg": 2.3333333333333335,
+      "rz_trips_pg": 3.7142857142857144,
+      "rz_td_pct": 0.6346153846153846,
+      "rz_allowed_pg": 4.214285714285714,
+      "rz_td_allowed_pct": 0.6271186440677966,
+      "go_fg_range_pg": 0.07142857142857142,
+      "form": {
+        "kicker": "T.Loop",
+        "weekly": [
+          {
+            "week": 1,
+            "points": 14.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 5
+          },
+          {
+            "week": 2,
+            "points": 5.0,
+            "attempts": 2,
+            "fg_made": 1,
+            "xp_made": 2
+          },
+          {
+            "week": 3,
+            "points": 12.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 4
+          },
+          {
+            "week": 4,
+            "points": 7.0,
+            "attempts": 2,
+            "fg_made": 1,
+            "xp_made": 3
+          },
+          {
+            "week": 5,
+            "points": 14.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 1
+          },
+          {
+            "week": 6,
+            "points": 3.0,
+            "attempts": 2,
+            "fg_made": 1,
+            "xp_made": 1
+          },
+          {
+            "week": 7,
+            "points": 7.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 1
+          },
+          {
+            "week": 8,
+            "points": 3.0,
+            "attempts": 2,
+            "fg_made": 1,
+            "xp_made": 1
+          },
+          {
+            "week": 9,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 10,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 11,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 12,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 14,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 15,
+            "points": 9.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 1
+          }
+        ],
+        "season_points": 74.0,
+        "season_ppg": 5.285714285714286,
+        "last3_ppg": 3.0,
+        "last5_ppg": 1.8,
+        "median_ppg": 4.0,
+        "robust_ppg": 5.285714285714286,
+        "low_rate": 0.5,
+        "high_rate": 0.21428571428571427,
+        "peak_share": 0.1891891891891892,
+        "fg_made": 15,
+        "fg_attempts": 19,
+        "xp_made": 19,
+        "fg_buckets_made": {
+          "0-39": 6,
+          "40-49": 4,
+          "50+": 5
+        },
+        "fg_buckets_attempts": {
+          "0-39": 7,
+          "40-49": 7,
+          "50+": 5
+        }
+      },
+      "opponent": "CLE",
+      "game_context": {
+        "weather": {
+          "status": "forecast",
+          "summary": "wind up to 6 mph, gusts 20 mph, precip up to 0.07 in/hr, 44\u00b0F",
+          "flags": [],
+          "wind_mph": 5.5,
+          "gust_mph": 19.9,
+          "precip_in_hour": 0.067,
+          "snow_cm": 0.0,
+          "source": "Open-Meteo hourly forecast, local 13:00\u201317:00"
+        },
+        "team_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "opponent_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "injury_data_error": "ValueError",
+        "venue": "M&T Bank Stadium",
+        "roof": "outdoors",
+        "game_date": "2026-12-27",
+        "weekday": "Sunday",
+        "kickoff_eastern": "13:00",
+        "neutral_site": false
+      },
+      "projected_fg_attempts": 1.9,
+      "projected_xp": 0.79,
+      "projected_points": 6.29,
+      "source": "transparent heuristic (not yet calibrated)",
+      "raw_projected_fg_attempts": 1.9,
+      "raw_projected_points": 6.29,
+      "opp_fg_allowed_pg": 2.142857142857143,
+      "opp_rz_td_allowed_pct": 0.6
+    },
+    {
+      "team": "BUF",
+      "team_name": "Buffalo Bills",
+      "games": 14,
+      "fg_attempts_pg": 2.142857142857143,
+      "fg_last3_pg": 1.0,
+      "fg_last5_pg": 2.0,
+      "fg_allowed_pg": 2.2142857142857144,
+      "fg_allowed_last3_pg": 2.3333333333333335,
+      "rz_trips_pg": 5.0,
+      "rz_td_pct": 0.7,
+      "rz_allowed_pg": 3.857142857142857,
+      "rz_td_allowed_pct": 0.6296296296296297,
+      "go_fg_range_pg": 0.5,
+      "form": {
+        "kicker": "T.Bass",
+        "weekly": [
+          {
+            "week": 1,
+            "points": 13.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 3
+          },
+          {
+            "week": 2,
+            "points": 5.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 5
+          },
+          {
+            "week": 3,
+            "points": 6.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 3
+          },
+          {
+            "week": 4,
+            "points": 8.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 2
+          },
+          {
+            "week": 5,
+            "points": 13.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 2
+          },
+          {
+            "week": 6,
+            "points": 17.0,
+            "attempts": 4,
+            "fg_made": 4,
+            "xp_made": 3
+          },
+          {
+            "week": 8,
+            "points": 16.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 3
+          },
+          {
+            "week": 9,
+            "points": 13.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 2
+          },
+          {
+            "week": 10,
+            "points": 7.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 4
+          },
+          {
+            "week": 11,
+            "points": 17.0,
+            "attempts": 5,
+            "fg_made": 4,
+            "xp_made": 2
+          },
+          {
+            "week": 12,
+            "points": 11.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 1
+          },
+          {
+            "week": 13,
+            "points": 7.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 3
+          },
+          {
+            "week": 14,
+            "points": 4.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 4
+          },
+          {
+            "week": 15,
+            "points": 9.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 2
+          }
+        ],
+        "season_points": 146.0,
+        "season_ppg": 10.428571428571429,
+        "last3_ppg": 6.666666666666667,
+        "last5_ppg": 9.6,
+        "median_ppg": 10.0,
+        "robust_ppg": 10.428571428571429,
+        "low_rate": 0.07142857142857142,
+        "high_rate": 0.5,
+        "peak_share": 0.11643835616438356,
+        "fg_made": 29,
+        "fg_attempts": 30,
+        "xp_made": 39,
+        "fg_buckets_made": {
+          "0-39": 14,
+          "40-49": 9,
+          "50+": 6
+        },
+        "fg_buckets_attempts": {
+          "0-39": 14,
+          "40-49": 9,
+          "50+": 7
+        }
+      },
+      "opponent": "DEN",
+      "game_context": {
+        "weather": {
+          "status": "forecast",
+          "summary": "wind up to 8 mph, gusts 8 mph, precip up to 0.00 in/hr, 46\u00b0F",
+          "flags": [],
+          "wind_mph": 7.8,
+          "gust_mph": 8.1,
+          "precip_in_hour": 0.0,
+          "snow_cm": 0.0,
+          "source": "Open-Meteo hourly forecast, local 14:00\u201318:00"
+        },
+        "team_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "opponent_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "injury_data_error": "ValueError",
+        "venue": "Empower Field at Mile High",
+        "roof": "outdoors",
+        "game_date": "2026-12-25",
+        "weekday": "Friday",
+        "kickoff_eastern": "16:30",
+        "neutral_site": false
+      },
+      "projected_fg_attempts": 2.02,
+      "projected_xp": 2.9,
+      "projected_points": 9.19,
+      "source": "transparent heuristic (not yet calibrated)",
+      "raw_projected_fg_attempts": 2.02,
+      "raw_projected_points": 9.19,
+      "opp_fg_allowed_pg": 2.357142857142857,
+      "opp_rz_td_allowed_pct": 0.5576923076923077
+    },
+    {
+      "team": "CAR",
+      "team_name": "Carolina Panthers",
+      "games": 14,
+      "fg_attempts_pg": 1.6428571428571428,
+      "fg_last3_pg": 1.0,
+      "fg_last5_pg": 1.2,
+      "fg_allowed_pg": 1.6428571428571428,
+      "fg_allowed_last3_pg": 2.0,
+      "rz_trips_pg": 4.642857142857143,
+      "rz_td_pct": 0.7538461538461538,
+      "rz_allowed_pg": 4.142857142857143,
+      "rz_td_allowed_pct": 0.7413793103448276,
+      "go_fg_range_pg": 0.6428571428571429,
+      "form": {
+        "kicker": "R.Fitzgerald",
+        "weekly": [
+          {
+            "week": 1,
+            "points": 8.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 4
+          },
+          {
+            "week": 2,
+            "points": 10.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 4
+          },
+          {
+            "week": 3,
+            "points": 15.0,
+            "attempts": 4,
+            "fg_made": 4,
+            "xp_made": 0
+          },
+          {
+            "week": 4,
+            "points": 9.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 2
+          },
+          {
+            "week": 6,
+            "points": 10.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 1
+          },
+          {
+            "week": 7,
+            "points": 1.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 1
+          },
+          {
+            "week": 8,
+            "points": 9.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 1
+          },
+          {
+            "week": 9,
+            "points": 2.0,
+            "attempts": 1,
+            "fg_made": 0,
+            "xp_made": 3
+          },
+          {
+            "week": 10,
+            "points": 11.0,
+            "attempts": 3,
+            "fg_made": 2,
+            "xp_made": 2
+          },
+          {
+            "week": 11,
+            "points": 9.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 3
+          },
+          {
+            "week": 12,
+            "points": 8.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 5
+          },
+          {
+            "week": 13,
+            "points": 3.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 0
+          },
+          {
+            "week": 14,
+            "points": 11.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 7
+          },
+          {
+            "week": 15,
+            "points": 10.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 6
+          }
+        ],
+        "season_points": 116.0,
+        "season_ppg": 8.285714285714286,
+        "last3_ppg": 8.0,
+        "last5_ppg": 8.2,
+        "median_ppg": 9.0,
+        "robust_ppg": 8.642857142857142,
+        "low_rate": 0.21428571428571427,
+        "high_rate": 0.42857142857142855,
+        "peak_share": 0.12931034482758622,
+        "fg_made": 21,
+        "fg_attempts": 23,
+        "xp_made": 39,
+        "fg_buckets_made": {
+          "0-39": 10,
+          "40-49": 6,
+          "50+": 5
+        },
+        "fg_buckets_attempts": {
+          "0-39": 10,
+          "40-49": 8,
+          "50+": 5
+        }
+      },
+      "opponent": "PIT",
+      "game_context": {
+        "weather": {
+          "status": "forecast",
+          "summary": "wind up to 5 mph, gusts 17 mph, precip up to 0.01 in/hr, 37\u00b0F",
+          "flags": [],
+          "wind_mph": 4.7,
+          "gust_mph": 17.0,
+          "precip_in_hour": 0.012,
+          "snow_cm": 0.0,
+          "source": "Open-Meteo hourly forecast, local 13:00\u201317:00"
+        },
+        "team_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "opponent_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "injury_data_error": "ValueError",
+        "venue": "Acrisure Stadium",
+        "roof": "outdoors",
+        "game_date": "2026-12-27",
+        "weekday": "Sunday",
+        "kickoff_eastern": "13:00",
+        "neutral_site": false
+      },
+      "projected_fg_attempts": 1.65,
+      "projected_xp": 3.64,
+      "projected_points": 8.62,
+      "source": "transparent heuristic (not yet calibrated)",
+      "raw_projected_fg_attempts": 1.65,
+      "raw_projected_points": 8.62,
+      "opp_fg_allowed_pg": 2.7142857142857144,
+      "opp_rz_td_allowed_pct": 0.5365853658536586
+    },
+    {
+      "team": "CHI",
+      "team_name": "Chicago Bears",
+      "games": 14,
+      "fg_attempts_pg": 2.0714285714285716,
+      "fg_last3_pg": 2.3333333333333335,
+      "fg_last5_pg": 2.0,
+      "fg_allowed_pg": 1.8571428571428572,
+      "fg_allowed_last3_pg": 2.0,
+      "rz_trips_pg": 5.0,
+      "rz_td_pct": 0.6285714285714286,
+      "rz_allowed_pg": 3.642857142857143,
+      "rz_td_allowed_pct": 0.6274509803921569,
+      "go_fg_range_pg": 0.7857142857142857,
+      "form": {
+        "kicker": "C.Santos",
+        "weekly": [
+          {
+            "week": 1,
+            "points": 12.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 8
+          },
+          {
+            "week": 2,
+            "points": 4.0,
+            "attempts": 2,
+            "fg_made": 1,
+            "xp_made": 0
+          },
+          {
+            "week": 3,
+            "points": 10.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 3
+          },
+          {
+            "week": 4,
+            "points": 11.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 2
+          },
+          {
+            "week": 5,
+            "points": 0.0,
+            "attempts": 1,
+            "fg_made": 0,
+            "xp_made": 1
+          },
+          {
+            "week": 6,
+            "points": 8.0,
+            "attempts": 2,
+            "fg_made": 1,
+            "xp_made": 4
+          },
+          {
+            "week": 7,
+            "points": 14.0,
+            "attempts": 4,
+            "fg_made": 3,
+            "xp_made": 3
+          },
+          {
+            "week": 8,
+            "points": 11.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 4
+          },
+          {
+            "week": 9,
+            "points": 9.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 3
+          },
+          {
+            "week": 11,
+            "points": 8.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 1
+          },
+          {
+            "week": 12,
+            "points": 8.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 4
+          },
+          {
+            "week": 13,
+            "points": 9.0,
+            "attempts": 3,
+            "fg_made": 2,
+            "xp_made": 3
+          },
+          {
+            "week": 14,
+            "points": 14.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 2
+          },
+          {
+            "week": 15,
+            "points": 3.0,
+            "attempts": 1,
+            "fg_made": 0,
+            "xp_made": 4
+          }
+        ],
+        "season_points": 121.0,
+        "season_ppg": 8.642857142857142,
+        "last3_ppg": 8.666666666666666,
+        "last5_ppg": 8.4,
+        "median_ppg": 9.0,
+        "robust_ppg": 8.756214285714286,
+        "low_rate": 0.21428571428571427,
+        "high_rate": 0.42857142857142855,
+        "peak_share": 0.11570247933884298,
+        "fg_made": 23,
+        "fg_attempts": 29,
+        "xp_made": 42,
+        "fg_buckets_made": {
+          "0-39": 10,
+          "40-49": 10,
+          "50+": 3
+        },
+        "fg_buckets_attempts": {
+          "0-39": 11,
+          "40-49": 12,
+          "50+": 6
+        }
+      },
+      "opponent": "GB",
+      "game_context": {
+        "weather": {
+          "status": "forecast",
+          "summary": "wind up to 15 mph, gusts 33 mph, precip up to 0.00 in/hr, 32\u00b0F",
+          "flags": [
+            "Wind 15+ mph",
+            "Gusts 30+ mph"
+          ],
+          "wind_mph": 15.3,
+          "gust_mph": 32.9,
+          "precip_in_hour": 0.0,
+          "snow_cm": 0.0,
+          "source": "Open-Meteo hourly forecast, local 12:00\u201316:00"
+        },
+        "team_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "opponent_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "injury_data_error": "ValueError",
+        "venue": "Soldier Field",
+        "roof": "outdoors",
+        "game_date": "2026-12-25",
+        "weekday": "Friday",
+        "kickoff_eastern": "13:00",
+        "neutral_site": false
+      },
+      "projected_fg_attempts": 1.69,
+      "projected_xp": 3.0,
+      "projected_points": 7.87,
+      "source": "transparent heuristic (not yet calibrated)",
+      "raw_projected_fg_attempts": 1.69,
+      "raw_projected_points": 7.87,
+      "opp_fg_allowed_pg": 1.2857142857142858,
+      "opp_rz_td_allowed_pct": 0.6666666666666666
+    },
+    {
+      "team": "CIN",
+      "team_name": "Cincinnati Bengals",
+      "games": 14,
+      "fg_attempts_pg": 1.7142857142857142,
+      "fg_last3_pg": 2.0,
+      "fg_last5_pg": 2.0,
+      "fg_allowed_pg": 2.142857142857143,
+      "fg_allowed_last3_pg": 1.6666666666666667,
+      "rz_trips_pg": 4.5,
+      "rz_td_pct": 0.6666666666666666,
+      "rz_allowed_pg": 4.357142857142857,
+      "rz_td_allowed_pct": 0.5245901639344263,
+      "go_fg_range_pg": 0.35714285714285715,
+      "form": {
+        "kicker": "E.McPherson",
+        "weekly": [
+          {
+            "week": 1,
+            "points": 19.0,
+            "attempts": 4,
+            "fg_made": 4,
+            "xp_made": 3
+          },
+          {
+            "week": 2,
+            "points": 12.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 2
+          },
+          {
+            "week": 3,
+            "points": 11.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 3
+          },
+          {
+            "week": 4,
+            "points": 5.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 2
+          },
+          {
+            "week": 5,
+            "points": 7.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 4
+          },
+          {
+            "week": 7,
+            "points": 5.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 5
+          },
+          {
+            "week": 8,
+            "points": 5.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 5
+          },
+          {
+            "week": 9,
+            "points": 13.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 4
+          },
+          {
+            "week": 10,
+            "points": 7.0,
+            "attempts": 2,
+            "fg_made": 1,
+            "xp_made": 5
+          },
+          {
+            "week": 11,
+            "points": 10.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 2
+          },
+          {
+            "week": 12,
+            "points": 9.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 1
+          },
+          {
+            "week": 13,
+            "points": 4.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 1
+          },
+          {
+            "week": 14,
+            "points": 16.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 3
+          },
+          {
+            "week": 15,
+            "points": 10.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 2
+          }
+        ],
+        "season_points": 133.0,
+        "season_ppg": 9.5,
+        "last3_ppg": 10.0,
+        "last5_ppg": 9.8,
+        "median_ppg": 9.5,
+        "robust_ppg": 9.5,
+        "low_rate": 0.07142857142857142,
+        "high_rate": 0.5,
+        "peak_share": 0.14285714285714285,
+        "fg_made": 23,
+        "fg_attempts": 24,
+        "xp_made": 42,
+        "fg_buckets_made": {
+          "0-39": 9,
+          "40-49": 5,
+          "50+": 9
+        },
+        "fg_buckets_attempts": {
+          "0-39": 9,
+          "40-49": 6,
+          "50+": 9
+        }
+      },
+      "opponent": "IND",
+      "game_context": {
+        "weather": {
+          "status": "roof_unknown",
+          "summary": "Roof state not verified",
+          "flags": []
+        },
+        "team_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "opponent_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "injury_data_error": "ValueError",
+        "venue": "Lucas Oil Stadium",
+        "roof": "nan",
+        "game_date": "2026-12-26",
+        "weekday": "Saturday",
+        "kickoff_eastern": "16:30",
+        "neutral_site": false
+      },
+      "projected_fg_attempts": 1.78,
+      "projected_xp": 2.45,
+      "projected_points": 8.11,
+      "source": "transparent heuristic (not yet calibrated)",
+      "raw_projected_fg_attempts": 1.78,
+      "raw_projected_points": 8.11,
+      "opp_fg_allowed_pg": 2.2142857142857144,
+      "opp_rz_td_allowed_pct": 0.6862745098039216
+    },
+    {
+      "team": "CLE",
+      "team_name": "Cleveland Browns",
+      "games": 14,
+      "fg_attempts_pg": 2.2857142857142856,
+      "fg_last3_pg": 2.0,
+      "fg_last5_pg": 2.2,
+      "fg_allowed_pg": 2.142857142857143,
+      "fg_allowed_last3_pg": 1.0,
+      "rz_trips_pg": 3.5714285714285716,
+      "rz_td_pct": 0.52,
+      "rz_allowed_pg": 3.5714285714285716,
+      "rz_td_allowed_pct": 0.6,
+      "go_fg_range_pg": 0.5,
+      "form": {
+        "kicker": "A.Szmyt",
+        "weekly": [
+          {
+            "week": 1,
+            "points": 4.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 1
+          },
+          {
+            "week": 2,
+            "points": 13.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 2
+          },
+          {
+            "week": 3,
+            "points": 9.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 1
+          },
+          {
+            "week": 4,
+            "points": 12.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 3
+          },
+          {
+            "week": 5,
+            "points": 7.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 0
+          },
+          {
+            "week": 6,
+            "points": 7.0,
+            "attempts": 3,
+            "fg_made": 2,
+            "xp_made": 1
+          },
+          {
+            "week": 7,
+            "points": 8.0,
+            "attempts": 3,
+            "fg_made": 2,
+            "xp_made": 3
+          },
+          {
+            "week": 8,
+            "points": 7.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 0
+          },
+          {
+            "week": 9,
+            "points": 13.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 1
+          },
+          {
+            "week": 10,
+            "points": 9.0,
+            "attempts": 3,
+            "fg_made": 2,
+            "xp_made": 3
+          },
+          {
+            "week": 12,
+            "points": 8.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 1
+          },
+          {
+            "week": 13,
+            "points": 9.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 3
+          },
+          {
+            "week": 14,
+            "points": 11.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 3
+          },
+          {
+            "week": 15,
+            "points": 7.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 1
+          }
+        ],
+        "season_points": 124.0,
+        "season_ppg": 8.857142857142858,
+        "last3_ppg": 9.0,
+        "last5_ppg": 8.8,
+        "median_ppg": 8.5,
+        "robust_ppg": 8.857142857142858,
+        "low_rate": 0.07142857142857142,
+        "high_rate": 0.2857142857142857,
+        "peak_share": 0.10483870967741936,
+        "fg_made": 29,
+        "fg_attempts": 32,
+        "xp_made": 23,
+        "fg_buckets_made": {
+          "0-39": 16,
+          "40-49": 9,
+          "50+": 4
+        },
+        "fg_buckets_attempts": {
+          "0-39": 16,
+          "40-49": 11,
+          "50+": 5
+        }
+      },
+      "opponent": "BAL",
+      "game_context": {
+        "weather": {
+          "status": "forecast",
+          "summary": "wind up to 6 mph, gusts 20 mph, precip up to 0.07 in/hr, 44\u00b0F",
+          "flags": [],
+          "wind_mph": 5.5,
+          "gust_mph": 19.9,
+          "precip_in_hour": 0.067,
+          "snow_cm": 0.0,
+          "source": "Open-Meteo hourly forecast, local 13:00\u201317:00"
+        },
+        "team_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "opponent_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "injury_data_error": "ValueError",
+        "venue": "M&T Bank Stadium",
+        "roof": "outdoors",
+        "game_date": "2026-12-27",
+        "weekday": "Sunday",
+        "kickoff_eastern": "13:00",
+        "neutral_site": false
+      },
+      "projected_fg_attempts": 2.19,
+      "projected_xp": 2.02,
+      "projected_points": 8.58,
+      "source": "transparent heuristic (not yet calibrated)",
+      "raw_projected_fg_attempts": 2.19,
+      "raw_projected_points": 8.58,
+      "opp_fg_allowed_pg": 2.4285714285714284,
+      "opp_rz_td_allowed_pct": 0.6271186440677966
+    },
+    {
+      "team": "DAL",
+      "team_name": "Dallas Cowboys",
+      "games": 14,
+      "fg_attempts_pg": 2.0714285714285716,
+      "fg_last3_pg": 1.3333333333333333,
+      "fg_last5_pg": 1.4,
+      "fg_allowed_pg": 1.9285714285714286,
+      "fg_allowed_last3_pg": 2.0,
+      "rz_trips_pg": 4.5,
+      "rz_td_pct": 0.7777777777777778,
+      "rz_allowed_pg": 5.0,
+      "rz_td_allowed_pct": 0.6857142857142857,
+      "go_fg_range_pg": 0.5,
+      "form": {
+        "kicker": "B.Aubrey",
+        "weekly": [
+          {
+            "week": 1,
+            "points": 2.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 2
+          },
+          {
+            "week": 2,
+            "points": 16.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 4
+          },
+          {
+            "week": 3,
+            "points": 10.0,
+            "attempts": 4,
+            "fg_made": 3,
+            "xp_made": 2
+          },
+          {
+            "week": 4,
+            "points": 10.0,
+            "attempts": 4,
+            "fg_made": 2,
+            "xp_made": 4
+          },
+          {
+            "week": 5,
+            "points": 5.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 1
+          },
+          {
+            "week": 6,
+            "points": 1.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 1
+          },
+          {
+            "week": 7,
+            "points": 14.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 3
+          },
+          {
+            "week": 8,
+            "points": 12.0,
+            "attempts": 4,
+            "fg_made": 3,
+            "xp_made": 3
+          },
+          {
+            "week": 9,
+            "points": 9.0,
+            "attempts": 3,
+            "fg_made": 2,
+            "xp_made": 3
+          },
+          {
+            "week": 10,
+            "points": 12.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 2
+          },
+          {
+            "week": 11,
+            "points": 10.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 6
+          },
+          {
+            "week": 12,
+            "points": 9.0,
+            "attempts": 2,
+            "fg_made": 1,
+            "xp_made": 5
+          },
+          {
+            "week": 13,
+            "points": 4.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 1
+          },
+          {
+            "week": 15,
+            "points": 6.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 2
+          }
+        ],
+        "season_points": 120.0,
+        "season_ppg": 8.571428571428571,
+        "last3_ppg": 6.333333333333333,
+        "last5_ppg": 8.2,
+        "median_ppg": 9.5,
+        "robust_ppg": 8.571428571428571,
+        "low_rate": 0.21428571428571427,
+        "high_rate": 0.5,
+        "peak_share": 0.13333333333333333,
+        "fg_made": 23,
+        "fg_attempts": 29,
+        "xp_made": 39,
+        "fg_buckets_made": {
+          "0-39": 11,
+          "40-49": 6,
+          "50+": 6
+        },
+        "fg_buckets_attempts": {
+          "0-39": 11,
+          "40-49": 7,
+          "50+": 11
+        }
+      },
+      "opponent": "JAX",
+      "game_context": {
+        "weather": {
+          "status": "roof_unknown",
+          "summary": "Roof state not verified",
+          "flags": []
+        },
+        "team_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "opponent_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "injury_data_error": "ValueError",
+        "venue": "AT&T Stadium",
+        "roof": "nan",
+        "game_date": "2026-12-27",
+        "weekday": "Sunday",
+        "kickoff_eastern": "20:20",
+        "neutral_site": false
+      },
+      "projected_fg_attempts": 1.84,
+      "projected_xp": 2.72,
+      "projected_points": 8.04,
+      "source": "transparent heuristic (not yet calibrated)",
+      "raw_projected_fg_attempts": 1.84,
+      "raw_projected_points": 8.04,
+      "opp_fg_allowed_pg": 2.0,
+      "opp_rz_td_allowed_pct": 0.5227272727272727
+    },
+    {
+      "team": "DEN",
+      "team_name": "Denver Broncos",
+      "games": 14,
+      "fg_attempts_pg": 2.0,
+      "fg_last3_pg": 2.0,
+      "fg_last5_pg": 1.8,
+      "fg_allowed_pg": 2.357142857142857,
+      "fg_allowed_last3_pg": 3.3333333333333335,
+      "rz_trips_pg": 3.7857142857142856,
+      "rz_td_pct": 0.660377358490566,
+      "rz_allowed_pg": 3.7142857142857144,
+      "rz_td_allowed_pct": 0.5576923076923077,
+      "go_fg_range_pg": 0.21428571428571427,
+      "form": {
+        "kicker": "W.Lutz",
+        "weekly": [
+          {
+            "week": 1,
+            "points": 4.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 1
+          },
+          {
+            "week": 2,
+            "points": 9.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 2
+          },
+          {
+            "week": 3,
+            "points": 1.0,
+            "attempts": 1,
+            "fg_made": 0,
+            "xp_made": 2
+          },
+          {
+            "week": 4,
+            "points": 8.0,
+            "attempts": 3,
+            "fg_made": 2,
+            "xp_made": 0
+          },
+          {
+            "week": 5,
+            "points": 10.0,
+            "attempts": 4,
+            "fg_made": 3,
+            "xp_made": 2
+          },
+          {
+            "week": 6,
+            "points": 7.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 2
+          },
+          {
+            "week": 7,
+            "points": 14.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 3
+          },
+          {
+            "week": 8,
+            "points": 9.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 2
+          },
+          {
+            "week": 9,
+            "points": 9.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 2
+          },
+          {
+            "week": 11,
+            "points": 8.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 5
+          },
+          {
+            "week": 12,
+            "points": 3.0,
+            "attempts": 2,
+            "fg_made": 1,
+            "xp_made": 0
+          },
+          {
+            "week": 13,
+            "points": 14.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 5
+          },
+          {
+            "week": 14,
+            "points": 10.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 1
+          },
+          {
+            "week": 15,
+            "points": 9.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 4
+          }
+        ],
+        "season_points": 115.0,
+        "season_ppg": 8.214285714285714,
+        "last3_ppg": 11.0,
+        "last5_ppg": 8.8,
+        "median_ppg": 9.0,
+        "robust_ppg": 8.5,
+        "low_rate": 0.21428571428571427,
+        "high_rate": 0.2857142857142857,
+        "peak_share": 0.12173913043478261,
+        "fg_made": 24,
+        "fg_attempts": 28,
+        "xp_made": 31,
+        "fg_buckets_made": {
+          "0-39": 12,
+          "40-49": 8,
+          "50+": 4
+        },
+        "fg_buckets_attempts": {
+          "0-39": 12,
+          "40-49": 10,
+          "50+": 6
+        }
+      },
+      "opponent": "BUF",
+      "game_context": {
+        "weather": {
+          "status": "forecast",
+          "summary": "wind up to 8 mph, gusts 8 mph, precip up to 0.00 in/hr, 46\u00b0F",
+          "flags": [],
+          "wind_mph": 7.8,
+          "gust_mph": 8.1,
+          "precip_in_hour": 0.0,
+          "snow_cm": 0.0,
+          "source": "Open-Meteo hourly forecast, local 14:00\u201318:00"
+        },
+        "team_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "opponent_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "injury_data_error": "ValueError",
+        "venue": "Empower Field at Mile High",
+        "roof": "outdoors",
+        "game_date": "2026-12-25",
+        "weekday": "Friday",
+        "kickoff_eastern": "16:30",
+        "neutral_site": false
+      },
+      "projected_fg_attempts": 2.09,
+      "projected_xp": 2.83,
+      "projected_points": 9.03,
+      "source": "transparent heuristic (not yet calibrated)",
+      "raw_projected_fg_attempts": 2.09,
+      "raw_projected_points": 9.03,
+      "opp_fg_allowed_pg": 2.2142857142857144,
+      "opp_rz_td_allowed_pct": 0.6296296296296297
+    },
+    {
+      "team": "DET",
+      "team_name": "Detroit Lions",
+      "games": 14,
+      "fg_attempts_pg": 1.9285714285714286,
+      "fg_last3_pg": 2.0,
+      "fg_last5_pg": 2.0,
+      "fg_allowed_pg": 1.3571428571428572,
+      "fg_allowed_last3_pg": 1.0,
+      "rz_trips_pg": 4.642857142857143,
+      "rz_td_pct": 0.6923076923076923,
+      "rz_allowed_pg": 4.071428571428571,
+      "rz_td_allowed_pct": 0.7017543859649122,
+      "go_fg_range_pg": 0.6428571428571429,
+      "form": {
+        "kicker": "J.Bates",
+        "weekly": [
+          {
+            "week": 1,
+            "points": 7.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 4
+          },
+          {
+            "week": 2,
+            "points": 7.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 4
+          },
+          {
+            "week": 3,
+            "points": 7.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 4
+          },
+          {
+            "week": 4,
+            "points": 18.0,
+            "attempts": 4,
+            "fg_made": 4,
+            "xp_made": 2
+          },
+          {
+            "week": 5,
+            "points": 10.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 6
+          },
+          {
+            "week": 7,
+            "points": 9.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 2
+          },
+          {
+            "week": 8,
+            "points": 6.0,
+            "attempts": 3,
+            "fg_made": 2,
+            "xp_made": 1
+          },
+          {
+            "week": 9,
+            "points": 15.0,
+            "attempts": 4,
+            "fg_made": 4,
+            "xp_made": 1
+          },
+          {
+            "week": 10,
+            "points": 5.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 5
+          },
+          {
+            "week": 11,
+            "points": 8.0,
+            "attempts": 2,
+            "fg_made": 1,
+            "xp_made": 4
+          },
+          {
+            "week": 12,
+            "points": 10.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 3
+          },
+          {
+            "week": 13,
+            "points": 7.0,
+            "attempts": 3,
+            "fg_made": 2,
+            "xp_made": 2
+          },
+          {
+            "week": 14,
+            "points": 9.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 4
+          },
+          {
+            "week": 15,
+            "points": 11.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 3
+          }
+        ],
+        "season_points": 129.0,
+        "season_ppg": 9.214285714285714,
+        "last3_ppg": 9.0,
+        "last5_ppg": 9.0,
+        "median_ppg": 8.5,
+        "robust_ppg": 8.865678571428571,
+        "low_rate": 0.0,
+        "high_rate": 0.35714285714285715,
+        "peak_share": 0.13953488372093023,
+        "fg_made": 24,
+        "fg_attempts": 27,
+        "xp_made": 45,
+        "fg_buckets_made": {
+          "0-39": 13,
+          "40-49": 7,
+          "50+": 4
+        },
+        "fg_buckets_attempts": {
+          "0-39": 13,
+          "40-49": 8,
+          "50+": 6
+        }
+      },
+      "opponent": "NYG",
+      "game_context": {
+        "weather": {
+          "status": "indoor",
+          "summary": "Indoor / roof closed",
+          "flags": []
+        },
+        "team_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "opponent_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "injury_data_error": "ValueError",
+        "venue": "Ford Field",
+        "roof": "dome",
+        "game_date": "2026-12-28",
+        "weekday": "Monday",
+        "kickoff_eastern": "20:15",
+        "neutral_site": false
+      },
+      "projected_fg_attempts": 1.83,
+      "projected_xp": 3.1,
+      "projected_points": 8.56,
+      "source": "transparent heuristic (not yet calibrated)",
+      "raw_projected_fg_attempts": 1.83,
+      "raw_projected_points": 8.56,
+      "opp_fg_allowed_pg": 1.7142857142857142,
+      "opp_rz_td_allowed_pct": 0.6785714285714286
+    },
+    {
+      "team": "GB",
+      "team_name": "Green Bay Packers",
+      "games": 14,
+      "fg_attempts_pg": 2.0714285714285716,
+      "fg_last3_pg": 2.0,
+      "fg_last5_pg": 2.0,
+      "fg_allowed_pg": 1.2857142857142858,
+      "fg_allowed_last3_pg": 0.6666666666666666,
+      "rz_trips_pg": 4.428571428571429,
+      "rz_td_pct": 0.6290322580645161,
+      "rz_allowed_pg": 4.071428571428571,
+      "rz_td_allowed_pct": 0.6666666666666666,
+      "go_fg_range_pg": 0.6428571428571429,
+      "form": {
+        "kicker": "T.Smack",
+        "weekly": [
+          {
+            "week": 1,
+            "points": 13.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 1
+          },
+          {
+            "week": 2,
+            "points": 8.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 2
+          },
+          {
+            "week": 3,
+            "points": 1.0,
+            "attempts": 1,
+            "fg_made": 0,
+            "xp_made": 2
+          },
+          {
+            "week": 4,
+            "points": 7.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 2
+          },
+          {
+            "week": 5,
+            "points": 3.0,
+            "attempts": 3,
+            "fg_made": 1,
+            "xp_made": 2
+          },
+          {
+            "week": 6,
+            "points": 12.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 2
+          },
+          {
+            "week": 7,
+            "points": 4.0,
+            "attempts": 3,
+            "fg_made": 1,
+            "xp_made": 2
+          },
+          {
+            "week": 8,
+            "points": 3.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 3
+          },
+          {
+            "week": 9,
+            "points": 16.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 4
+          },
+          {
+            "week": 10,
+            "points": 4.0,
+            "attempts": 2,
+            "fg_made": 1,
+            "xp_made": 1
+          },
+          {
+            "week": 12,
+            "points": 10.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 1
+          },
+          {
+            "week": 13,
+            "points": 18.0,
+            "attempts": 4,
+            "fg_made": 4,
+            "xp_made": 3
+          },
+          {
+            "week": 14,
+            "points": 6.0,
+            "attempts": 2,
+            "fg_made": 1,
+            "xp_made": 4
+          },
+          {
+            "week": 15,
+            "points": 4.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 4
+          }
+        ],
+        "season_points": 109.0,
+        "season_ppg": 7.785714285714286,
+        "last3_ppg": 9.333333333333334,
+        "last5_ppg": 8.4,
+        "median_ppg": 6.5,
+        "robust_ppg": 7.785714285714286,
+        "low_rate": 0.42857142857142855,
+        "high_rate": 0.35714285714285715,
+        "peak_share": 0.1651376146788991,
+        "fg_made": 22,
+        "fg_attempts": 29,
+        "xp_made": 33,
+        "fg_buckets_made": {
+          "0-39": 10,
+          "40-49": 7,
+          "50+": 5
+        },
+        "fg_buckets_attempts": {
+          "0-39": 12,
+          "40-49": 10,
+          "50+": 7
+        }
+      },
+      "opponent": "CHI",
+      "game_context": {
+        "weather": {
+          "status": "forecast",
+          "summary": "wind up to 15 mph, gusts 33 mph, precip up to 0.00 in/hr, 32\u00b0F",
+          "flags": [
+            "Wind 15+ mph",
+            "Gusts 30+ mph"
+          ],
+          "wind_mph": 15.3,
+          "gust_mph": 32.9,
+          "precip_in_hour": 0.0,
+          "snow_cm": 0.0,
+          "source": "Open-Meteo hourly forecast, local 12:00\u201316:00"
+        },
+        "team_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "opponent_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "injury_data_error": "ValueError",
+        "venue": "Soldier Field",
+        "roof": "outdoors",
+        "game_date": "2026-12-25",
+        "weekday": "Friday",
+        "kickoff_eastern": "13:00",
+        "neutral_site": false
+      },
+      "projected_fg_attempts": 1.97,
+      "projected_xp": 3.08,
+      "projected_points": 8.63,
+      "source": "transparent heuristic (not yet calibrated)",
+      "raw_projected_fg_attempts": 1.97,
+      "raw_projected_points": 8.63,
+      "opp_fg_allowed_pg": 1.8571428571428572,
+      "opp_rz_td_allowed_pct": 0.6274509803921569
+    },
+    {
+      "team": "HOU",
+      "team_name": "Houston Texans",
+      "games": 14,
+      "fg_attempts_pg": 2.357142857142857,
+      "fg_last3_pg": 2.3333333333333335,
+      "fg_last5_pg": 2.6,
+      "fg_allowed_pg": 2.7142857142857144,
+      "fg_allowed_last3_pg": 2.6666666666666665,
+      "rz_trips_pg": 3.857142857142857,
+      "rz_td_pct": 0.6111111111111112,
+      "rz_allowed_pg": 3.642857142857143,
+      "rz_td_allowed_pct": 0.5686274509803921,
+      "go_fg_range_pg": 0.42857142857142855,
+      "form": {
+        "kicker": "K.Fairbairn",
+        "weekly": [
+          {
+            "week": 1,
+            "points": 9.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 4
+          },
+          {
+            "week": 2,
+            "points": 6.0,
+            "attempts": 3,
+            "fg_made": 2,
+            "xp_made": 0
+          },
+          {
+            "week": 3,
+            "points": 5.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 2
+          },
+          {
+            "week": 4,
+            "points": 16.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 3
+          },
+          {
+            "week": 5,
+            "points": 17.0,
+            "attempts": 4,
+            "fg_made": 4,
+            "xp_made": 2
+          },
+          {
+            "week": 6,
+            "points": 11.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 4
+          },
+          {
+            "week": 7,
+            "points": 11.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 1
+          },
+          {
+            "week": 9,
+            "points": 17.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 5
+          },
+          {
+            "week": 10,
+            "points": 7.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 3
+          },
+          {
+            "week": 11,
+            "points": 6.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 3
+          },
+          {
+            "week": 12,
+            "points": 17.0,
+            "attempts": 5,
+            "fg_made": 4,
+            "xp_made": 2
+          },
+          {
+            "week": 13,
+            "points": 3.0,
+            "attempts": 2,
+            "fg_made": 1,
+            "xp_made": 1
+          },
+          {
+            "week": 14,
+            "points": 15.0,
+            "attempts": 4,
+            "fg_made": 4,
+            "xp_made": 1
+          },
+          {
+            "week": 15,
+            "points": 6.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 1
+          }
+        ],
+        "season_points": 146.0,
+        "season_ppg": 10.428571428571429,
+        "last3_ppg": 8.0,
+        "last5_ppg": 9.4,
+        "median_ppg": 10.0,
+        "robust_ppg": 10.428571428571429,
+        "low_rate": 0.07142857142857142,
+        "high_rate": 0.5,
+        "peak_share": 0.11643835616438356,
+        "fg_made": 30,
+        "fg_attempts": 33,
+        "xp_made": 32,
+        "fg_buckets_made": {
+          "0-39": 13,
+          "40-49": 7,
+          "50+": 10
+        },
+        "fg_buckets_attempts": {
+          "0-39": 13,
+          "40-49": 8,
+          "50+": 12
+        }
+      },
+      "opponent": "PHI",
+      "game_context": {
+        "weather": {
+          "status": "forecast",
+          "summary": "wind up to 11 mph, gusts 23 mph, precip up to 0.06 in/hr, 52\u00b0F",
+          "flags": [],
+          "wind_mph": 11.3,
+          "gust_mph": 23.3,
+          "precip_in_hour": 0.055,
+          "snow_cm": 0.0,
+          "source": "Open-Meteo hourly forecast, local 20:00\u201324:00"
+        },
+        "team_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "opponent_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "injury_data_error": "ValueError",
+        "venue": "Lincoln Financial Field",
+        "roof": "outdoors",
+        "game_date": "2026-12-24",
+        "weekday": "Thursday",
+        "kickoff_eastern": "20:15",
+        "neutral_site": false
+      },
+      "projected_fg_attempts": 2.81,
+      "projected_xp": 1.58,
+      "projected_points": 10.33,
+      "source": "transparent heuristic (not yet calibrated)",
+      "raw_projected_fg_attempts": 2.81,
+      "raw_projected_points": 10.33,
+      "opp_fg_allowed_pg": 2.9285714285714284,
+      "opp_rz_td_allowed_pct": 0.6129032258064516
+    },
+    {
+      "team": "IND",
+      "team_name": "Indianapolis Colts",
+      "games": 14,
+      "fg_attempts_pg": 2.5,
+      "fg_last3_pg": 2.3333333333333335,
+      "fg_last5_pg": 2.2,
+      "fg_allowed_pg": 2.2142857142857144,
+      "fg_allowed_last3_pg": 1.3333333333333333,
+      "rz_trips_pg": 3.0714285714285716,
+      "rz_td_pct": 0.627906976744186,
+      "rz_allowed_pg": 3.642857142857143,
+      "rz_td_allowed_pct": 0.6862745098039216,
+      "go_fg_range_pg": 0.5,
+      "form": {
+        "kicker": "S.Shrader",
+        "weekly": [
+          {
+            "week": 1,
+            "points": 7.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 2
+          },
+          {
+            "week": 2,
+            "points": 14.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 3
+          },
+          {
+            "week": 3,
+            "points": 17.0,
+            "attempts": 4,
+            "fg_made": 4,
+            "xp_made": 1
+          },
+          {
+            "week": 4,
+            "points": 16.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 3
+          },
+          {
+            "week": 5,
+            "points": 21.0,
+            "attempts": 5,
+            "fg_made": 5,
+            "xp_made": 1
+          },
+          {
+            "week": 6,
+            "points": 9.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 2
+          },
+          {
+            "week": 7,
+            "points": 3.0,
+            "attempts": 3,
+            "fg_made": 1,
+            "xp_made": 1
+          },
+          {
+            "week": 8,
+            "points": 1.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 1
+          },
+          {
+            "week": 9,
+            "points": 16.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 2
+          },
+          {
+            "week": 10,
+            "points": 8.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 3
+          },
+          {
+            "week": 11,
+            "points": 1.0,
+            "attempts": 3,
+            "fg_made": 1,
+            "xp_made": 0
+          },
+          {
+            "week": 12,
+            "points": 14.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 3
+          },
+          {
+            "week": 14,
+            "points": 7.0,
+            "attempts": 4,
+            "fg_made": 2,
+            "xp_made": 3
+          },
+          {
+            "week": 15,
+            "points": 2.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 2
+          }
+        ],
+        "season_points": 136.0,
+        "season_ppg": 9.714285714285714,
+        "last3_ppg": 7.666666666666667,
+        "last5_ppg": 6.4,
+        "median_ppg": 8.5,
+        "robust_ppg": 9.714285714285714,
+        "low_rate": 0.2857142857142857,
+        "high_rate": 0.42857142857142855,
+        "peak_share": 0.15441176470588236,
+        "fg_made": 29,
+        "fg_attempts": 35,
+        "xp_made": 27,
+        "fg_buckets_made": {
+          "0-39": 10,
+          "40-49": 10,
+          "50+": 9
+        },
+        "fg_buckets_attempts": {
+          "0-39": 10,
+          "40-49": 11,
+          "50+": 14
+        }
+      },
+      "opponent": "CIN",
+      "game_context": {
+        "weather": {
+          "status": "roof_unknown",
+          "summary": "Roof state not verified",
+          "flags": []
+        },
+        "team_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "opponent_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "injury_data_error": "ValueError",
+        "venue": "Lucas Oil Stadium",
+        "roof": "nan",
+        "game_date": "2026-12-26",
+        "weekday": "Saturday",
+        "kickoff_eastern": "16:30",
+        "neutral_site": false
+      },
+      "projected_fg_attempts": 2.18,
+      "projected_xp": 2.33,
+      "projected_points": 8.91,
+      "source": "transparent heuristic (not yet calibrated)",
+      "raw_projected_fg_attempts": 2.18,
+      "raw_projected_points": 8.91,
+      "opp_fg_allowed_pg": 2.142857142857143,
+      "opp_rz_td_allowed_pct": 0.5245901639344263
+    },
+    {
+      "team": "JAX",
+      "team_name": "Jacksonville Jaguars",
+      "games": 14,
+      "fg_attempts_pg": 2.357142857142857,
+      "fg_last3_pg": 2.0,
+      "fg_last5_pg": 2.6,
+      "fg_allowed_pg": 2.0,
+      "fg_allowed_last3_pg": 2.3333333333333335,
+      "rz_trips_pg": 4.357142857142857,
+      "rz_td_pct": 0.6557377049180327,
+      "rz_allowed_pg": 3.142857142857143,
+      "rz_td_allowed_pct": 0.5227272727272727,
+      "go_fg_range_pg": 0.6428571428571429,
+      "form": {
+        "kicker": "C.Little",
+        "weekly": [
+          {
+            "week": 1,
+            "points": 12.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 4
+          },
+          {
+            "week": 2,
+            "points": 7.0,
+            "attempts": 3,
+            "fg_made": 2,
+            "xp_made": 1
+          },
+          {
+            "week": 3,
+            "points": 4.0,
+            "attempts": 1,
+            "fg_made": 0,
+            "xp_made": 5
+          },
+          {
+            "week": 4,
+            "points": 14.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 1
+          },
+          {
+            "week": 5,
+            "points": 9.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 1
+          },
+          {
+            "week": 6,
+            "points": 9.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 4
+          },
+          {
+            "week": 8,
+            "points": 6.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 6
+          },
+          {
+            "week": 9,
+            "points": 17.0,
+            "attempts": 4,
+            "fg_made": 4,
+            "xp_made": 3
+          },
+          {
+            "week": 10,
+            "points": 19.0,
+            "attempts": 4,
+            "fg_made": 4,
+            "xp_made": 4
+          },
+          {
+            "week": 11,
+            "points": 13.0,
+            "attempts": 4,
+            "fg_made": 4,
+            "xp_made": 0
+          },
+          {
+            "week": 12,
+            "points": 15.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 4
+          },
+          {
+            "week": 13,
+            "points": 3.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 0
+          },
+          {
+            "week": 14,
+            "points": 9.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 3
+          },
+          {
+            "week": 15,
+            "points": 12.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 1
+          }
+        ],
+        "season_points": 149.0,
+        "season_ppg": 10.642857142857142,
+        "last3_ppg": 8.0,
+        "last5_ppg": 10.4,
+        "median_ppg": 10.5,
+        "robust_ppg": 10.642857142857142,
+        "low_rate": 0.14285714285714285,
+        "high_rate": 0.5,
+        "peak_share": 0.12751677852348994,
+        "fg_made": 31,
+        "fg_attempts": 33,
+        "xp_made": 37,
+        "fg_buckets_made": {
+          "0-39": 15,
+          "40-49": 11,
+          "50+": 5
+        },
+        "fg_buckets_attempts": {
+          "0-39": 15,
+          "40-49": 11,
+          "50+": 7
+        }
+      },
+      "opponent": "DAL",
+      "game_context": {
+        "weather": {
+          "status": "roof_unknown",
+          "summary": "Roof state not verified",
+          "flags": []
+        },
+        "team_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "opponent_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "injury_data_error": "ValueError",
+        "venue": "AT&T Stadium",
+        "roof": "nan",
+        "game_date": "2026-12-27",
+        "weekday": "Sunday",
+        "kickoff_eastern": "20:20",
+        "neutral_site": false
+      },
+      "projected_fg_attempts": 2.03,
+      "projected_xp": 1.92,
+      "projected_points": 8.2,
+      "source": "transparent heuristic (not yet calibrated)",
+      "raw_projected_fg_attempts": 2.03,
+      "raw_projected_points": 8.2,
+      "opp_fg_allowed_pg": 1.9285714285714286,
+      "opp_rz_td_allowed_pct": 0.6857142857142857
+    },
+    {
+      "team": "KC",
+      "team_name": "Kansas City Chiefs",
+      "games": 14,
+      "fg_attempts_pg": 2.2857142857142856,
+      "fg_last3_pg": 3.0,
+      "fg_last5_pg": 2.6,
+      "fg_allowed_pg": 2.2857142857142856,
+      "fg_allowed_last3_pg": 2.6666666666666665,
+      "rz_trips_pg": 4.285714285714286,
+      "rz_td_pct": 0.65,
+      "rz_allowed_pg": 3.0,
+      "rz_td_allowed_pct": 0.47619047619047616,
+      "go_fg_range_pg": 0.5,
+      "form": {
+        "kicker": "J.Tucker",
+        "weekly": [
+          {
+            "week": 1,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 2,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 3,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 4,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 6,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 7,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 8,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 9,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 10,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 11,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 12,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 13,
+            "points": 9.0,
+            "attempts": 4,
+            "fg_made": 3,
+            "xp_made": 0
+          },
+          {
+            "week": 14,
+            "points": 9.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 2
+          },
+          {
+            "week": 15,
+            "points": 8.0,
+            "attempts": 3,
+            "fg_made": 2,
+            "xp_made": 2
+          }
+        ],
+        "season_points": 26.0,
+        "season_ppg": 1.8571428571428572,
+        "last3_ppg": 8.666666666666666,
+        "last5_ppg": 5.2,
+        "median_ppg": 0.0,
+        "robust_ppg": 1.0714285714285714,
+        "low_rate": 0.7857142857142857,
+        "high_rate": 0.0,
+        "peak_share": 0.34615384615384615,
+        "fg_made": 7,
+        "fg_attempts": 9,
+        "xp_made": 4,
+        "fg_buckets_made": {
+          "0-39": 4,
+          "40-49": 3,
+          "50+": 0
+        },
+        "fg_buckets_attempts": {
+          "0-39": 4,
+          "40-49": 4,
+          "50+": 1
+        }
+      },
+      "opponent": "SF",
+      "game_context": {
+        "weather": {
+          "status": "forecast",
+          "summary": "wind up to 12 mph, gusts 23 mph, precip up to 0.00 in/hr, 41\u00b0F",
+          "flags": [],
+          "wind_mph": 11.8,
+          "gust_mph": 22.8,
+          "precip_in_hour": 0.0,
+          "snow_cm": 0.0,
+          "source": "Open-Meteo hourly forecast, local 15:00\u201319:00"
+        },
+        "team_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "opponent_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "injury_data_error": "ValueError",
+        "venue": "GEHA Field at Arrowhead Stadium",
+        "roof": "outdoors",
+        "game_date": "2026-12-27",
+        "weekday": "Sunday",
+        "kickoff_eastern": "16:25",
+        "neutral_site": false
+      },
+      "projected_fg_attempts": 2.47,
+      "projected_xp": 0.86,
+      "projected_points": 8.03,
+      "source": "transparent heuristic (not yet calibrated)",
+      "raw_projected_fg_attempts": 2.47,
+      "raw_projected_points": 8.03,
+      "opp_fg_allowed_pg": 2.2142857142857144,
+      "opp_rz_td_allowed_pct": 0.5833333333333334
+    },
+    {
+      "team": "LA",
+      "team_name": "Los Angeles Rams",
+      "games": 14,
+      "fg_attempts_pg": 1.8571428571428572,
+      "fg_last3_pg": 2.3333333333333335,
+      "fg_last5_pg": 2.6,
+      "fg_allowed_pg": 2.7142857142857144,
+      "fg_allowed_last3_pg": 2.6666666666666665,
+      "rz_trips_pg": 4.5,
+      "rz_td_pct": 0.6031746031746031,
+      "rz_allowed_pg": 3.142857142857143,
+      "rz_td_allowed_pct": 0.5227272727272727,
+      "go_fg_range_pg": 0.5714285714285714,
+      "form": {
+        "kicker": "B.McManus",
+        "weekly": [
+          {
+            "week": 1,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 2,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 3,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 4,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 5,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 6,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 7,
+            "points": 5.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 5
+          },
+          {
+            "week": 8,
+            "points": 6.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 3
+          },
+          {
+            "week": 9,
+            "points": 8.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 2
+          },
+          {
+            "week": 10,
+            "points": 11.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 4
+          },
+          {
+            "week": 12,
+            "points": 17.0,
+            "attempts": 4,
+            "fg_made": 4,
+            "xp_made": 2
+          },
+          {
+            "week": 13,
+            "points": 3.0,
+            "attempts": 2,
+            "fg_made": 1,
+            "xp_made": 1
+          },
+          {
+            "week": 14,
+            "points": 13.0,
+            "attempts": 4,
+            "fg_made": 4,
+            "xp_made": 0
+          },
+          {
+            "week": 15,
+            "points": 6.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 3
+          }
+        ],
+        "season_points": 69.0,
+        "season_ppg": 4.928571428571429,
+        "last3_ppg": 7.333333333333333,
+        "last5_ppg": 10.0,
+        "median_ppg": 4.0,
+        "robust_ppg": 4.928571428571429,
+        "low_rate": 0.5,
+        "high_rate": 0.21428571428571427,
+        "peak_share": 0.2463768115942029,
+        "fg_made": 15,
+        "fg_attempts": 16,
+        "xp_made": 20,
+        "fg_buckets_made": {
+          "0-39": 10,
+          "40-49": 5,
+          "50+": 0
+        },
+        "fg_buckets_attempts": {
+          "0-39": 10,
+          "40-49": 6,
+          "50+": 0
+        }
+      },
+      "opponent": "SEA",
+      "game_context": {
+        "weather": {
+          "status": "forecast",
+          "summary": "wind up to 11 mph, gusts 23 mph, precip up to 0.00 in/hr, 43\u00b0F",
+          "flags": [],
+          "wind_mph": 10.6,
+          "gust_mph": 22.6,
+          "precip_in_hour": 0.0,
+          "snow_cm": 0.0,
+          "source": "Open-Meteo hourly forecast, local 17:00\u201321:00"
+        },
+        "team_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "opponent_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "injury_data_error": "ValueError",
+        "venue": "Lumen Field",
+        "roof": "outdoors",
+        "game_date": "2026-12-25",
+        "weekday": "Friday",
+        "kickoff_eastern": "20:15",
+        "neutral_site": false
+      },
+      "projected_fg_attempts": 1.89,
+      "projected_xp": 1.38,
+      "projected_points": 6.93,
+      "source": "transparent heuristic (not yet calibrated)",
+      "raw_projected_fg_attempts": 1.89,
+      "raw_projected_points": 6.93,
+      "opp_fg_allowed_pg": 1.7142857142857142,
+      "opp_rz_td_allowed_pct": 0.5897435897435898
+    },
+    {
+      "team": "LAC",
+      "team_name": "Los Angeles Chargers",
+      "games": 14,
+      "fg_attempts_pg": 1.9285714285714286,
+      "fg_last3_pg": 1.6666666666666667,
+      "fg_last5_pg": 1.4,
+      "fg_allowed_pg": 2.4285714285714284,
+      "fg_allowed_last3_pg": 3.3333333333333335,
+      "rz_trips_pg": 3.0714285714285716,
+      "rz_td_pct": 0.5581395348837209,
+      "rz_allowed_pg": 4.928571428571429,
+      "rz_td_allowed_pct": 0.5942028985507246,
+      "go_fg_range_pg": 0.42857142857142855,
+      "form": {
+        "kicker": "C.Dicker",
+        "weekly": [
+          {
+            "week": 1,
+            "points": 2.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 2
+          },
+          {
+            "week": 2,
+            "points": 1.0,
+            "attempts": 1,
+            "fg_made": 0,
+            "xp_made": 2
+          },
+          {
+            "week": 3,
+            "points": 9.0,
+            "attempts": 4,
+            "fg_made": 3,
+            "xp_made": 1
+          },
+          {
+            "week": 4,
+            "points": 12.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 2
+          },
+          {
+            "week": 5,
+            "points": 6.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 2
+          },
+          {
+            "week": 6,
+            "points": 6.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 0
+          },
+          {
+            "week": 8,
+            "points": 11.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 0
+          },
+          {
+            "week": 9,
+            "points": 13.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 1
+          },
+          {
+            "week": 10,
+            "points": 11.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 2
+          },
+          {
+            "week": 11,
+            "points": 8.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 3
+          },
+          {
+            "week": 12,
+            "points": 4.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 1
+          },
+          {
+            "week": 13,
+            "points": 15.0,
+            "attempts": 4,
+            "fg_made": 4,
+            "xp_made": 0
+          },
+          {
+            "week": 14,
+            "points": 5.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 5
+          },
+          {
+            "week": 15,
+            "points": 0.0,
+            "attempts": 1,
+            "fg_made": 0,
+            "xp_made": 1
+          }
+        ],
+        "season_points": 103.0,
+        "season_ppg": 7.357142857142857,
+        "last3_ppg": 6.666666666666667,
+        "last5_ppg": 6.4,
+        "median_ppg": 7.0,
+        "robust_ppg": 7.357142857142857,
+        "low_rate": 0.2857142857142857,
+        "high_rate": 0.35714285714285715,
+        "peak_share": 0.14563106796116504,
+        "fg_made": 24,
+        "fg_attempts": 27,
+        "xp_made": 22,
+        "fg_buckets_made": {
+          "0-39": 15,
+          "40-49": 6,
+          "50+": 3
+        },
+        "fg_buckets_attempts": {
+          "0-39": 15,
+          "40-49": 7,
+          "50+": 5
+        }
+      },
+      "opponent": "MIA",
+      "game_context": {
+        "weather": {
+          "status": "forecast",
+          "summary": "wind up to 13 mph, gusts 8 mph, precip up to 0.00 in/hr, 82\u00b0F",
+          "flags": [],
+          "wind_mph": 12.7,
+          "gust_mph": 8.5,
+          "precip_in_hour": 0.0,
+          "snow_cm": 0.0,
+          "source": "Open-Meteo hourly forecast, local 13:00\u201317:00"
+        },
+        "team_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "opponent_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "injury_data_error": "ValueError",
+        "venue": "Hard Rock Stadium",
+        "roof": "outdoors",
+        "game_date": "2026-12-27",
+        "weekday": "Sunday",
+        "kickoff_eastern": "13:00",
+        "neutral_site": false
+      },
+      "projected_fg_attempts": 1.81,
+      "projected_xp": 1.81,
+      "projected_points": 7.14,
+      "source": "transparent heuristic (not yet calibrated)",
+      "raw_projected_fg_attempts": 1.81,
+      "raw_projected_points": 7.14,
+      "opp_fg_allowed_pg": 2.357142857142857,
+      "opp_rz_td_allowed_pct": 0.6666666666666666
+    },
+    {
+      "team": "LV",
+      "team_name": "Las Vegas Raiders",
+      "games": 14,
+      "fg_attempts_pg": 2.5,
+      "fg_last3_pg": 3.6666666666666665,
+      "fg_last5_pg": 2.8,
+      "fg_allowed_pg": 1.4285714285714286,
+      "fg_allowed_last3_pg": 1.0,
+      "rz_trips_pg": 4.428571428571429,
+      "rz_td_pct": 0.5483870967741935,
+      "rz_allowed_pg": 4.857142857142857,
+      "rz_td_allowed_pct": 0.7205882352941176,
+      "go_fg_range_pg": 0.5714285714285714,
+      "form": {
+        "kicker": "M.Gay",
+        "weekly": [
+          {
+            "week": 1,
+            "points": 10.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 3
+          },
+          {
+            "week": 2,
+            "points": 8.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 3
+          },
+          {
+            "week": 3,
+            "points": 12.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 2
+          },
+          {
+            "week": 4,
+            "points": 16.0,
+            "attempts": 4,
+            "fg_made": 4,
+            "xp_made": 1
+          },
+          {
+            "week": 5,
+            "points": 5.0,
+            "attempts": 2,
+            "fg_made": 1,
+            "xp_made": 2
+          },
+          {
+            "week": 6,
+            "points": 12.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 3
+          },
+          {
+            "week": 7,
+            "points": 8.0,
+            "attempts": 4,
+            "fg_made": 3,
+            "xp_made": 0
+          },
+          {
+            "week": 8,
+            "points": 10.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 5
+          },
+          {
+            "week": 9,
+            "points": 7.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 2
+          },
+          {
+            "week": 10,
+            "points": 8.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 1
+          },
+          {
+            "week": 11,
+            "points": 6.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 3
+          },
+          {
+            "week": 12,
+            "points": 13.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 1
+          },
+          {
+            "week": 14,
+            "points": 13.0,
+            "attempts": 5,
+            "fg_made": 4,
+            "xp_made": 0
+          },
+          {
+            "week": 15,
+            "points": 14.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 3
+          }
+        ],
+        "season_points": 142.0,
+        "season_ppg": 10.142857142857142,
+        "last3_ppg": 13.333333333333334,
+        "last5_ppg": 10.8,
+        "median_ppg": 10.0,
+        "robust_ppg": 10.142857142857142,
+        "low_rate": 0.0,
+        "high_rate": 0.5714285714285714,
+        "peak_share": 0.11267605633802817,
+        "fg_made": 32,
+        "fg_attempts": 35,
+        "xp_made": 29,
+        "fg_buckets_made": {
+          "0-39": 18,
+          "40-49": 8,
+          "50+": 6
+        },
+        "fg_buckets_attempts": {
+          "0-39": 18,
+          "40-49": 10,
+          "50+": 7
+        }
+      },
+      "opponent": "TEN",
+      "game_context": {
+        "weather": {
+          "status": "indoor",
+          "summary": "Indoor / roof closed",
+          "flags": []
+        },
+        "team_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "opponent_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "injury_data_error": "ValueError",
+        "venue": "Allegiant Stadium",
+        "roof": "dome",
+        "game_date": "2026-12-27",
+        "weekday": "Sunday",
+        "kickoff_eastern": "16:05",
+        "neutral_site": false
+      },
+      "projected_fg_attempts": 2.5,
+      "projected_xp": 1.67,
+      "projected_points": 9.22,
+      "source": "transparent heuristic (not yet calibrated)",
+      "raw_projected_fg_attempts": 2.5,
+      "raw_projected_points": 9.22,
+      "opp_fg_allowed_pg": 2.2142857142857144,
+      "opp_rz_td_allowed_pct": 0.6984126984126984
+    },
+    {
+      "team": "MIA",
+      "team_name": "Miami Dolphins",
+      "games": 14,
+      "fg_attempts_pg": 2.0,
+      "fg_last3_pg": 1.3333333333333333,
+      "fg_last5_pg": 1.8,
+      "fg_allowed_pg": 2.357142857142857,
+      "fg_allowed_last3_pg": 1.6666666666666667,
+      "rz_trips_pg": 2.642857142857143,
+      "rz_td_pct": 0.5405405405405406,
+      "rz_allowed_pg": 4.285714285714286,
+      "rz_td_allowed_pct": 0.6666666666666666,
+      "go_fg_range_pg": 0.5714285714285714,
+      "form": {
+        "kicker": "D.Carlson",
+        "weekly": [
+          {
+            "week": 1,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 2,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 3,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 4,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 5,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 7,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 8,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 9,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 10,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 11,
+            "points": 13.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 0
+          },
+          {
+            "week": 12,
+            "points": 6.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 0
+          },
+          {
+            "week": 13,
+            "points": 5.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 1
+          },
+          {
+            "week": 14,
+            "points": 13.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 2
+          },
+          {
+            "week": 15,
+            "points": 1.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 1
+          }
+        ],
+        "season_points": 38.0,
+        "season_ppg": 2.7142857142857144,
+        "last3_ppg": 6.333333333333333,
+        "last5_ppg": 7.6,
+        "median_ppg": 0.0,
+        "robust_ppg": 1.5,
+        "low_rate": 0.7142857142857143,
+        "high_rate": 0.14285714285714285,
+        "peak_share": 0.34210526315789475,
+        "fg_made": 9,
+        "fg_attempts": 9,
+        "xp_made": 4,
+        "fg_buckets_made": {
+          "0-39": 5,
+          "40-49": 1,
+          "50+": 3
+        },
+        "fg_buckets_attempts": {
+          "0-39": 5,
+          "40-49": 1,
+          "50+": 3
+        }
+      },
+      "opponent": "LAC",
+      "game_context": {
+        "weather": {
+          "status": "forecast",
+          "summary": "wind up to 13 mph, gusts 8 mph, precip up to 0.00 in/hr, 82\u00b0F",
+          "flags": [],
+          "wind_mph": 12.7,
+          "gust_mph": 8.5,
+          "precip_in_hour": 0.0,
+          "snow_cm": 0.0,
+          "source": "Open-Meteo hourly forecast, local 13:00\u201317:00"
+        },
+        "team_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "opponent_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "injury_data_error": "ValueError",
+        "venue": "Hard Rock Stadium",
+        "roof": "outdoors",
+        "game_date": "2026-12-27",
+        "weekday": "Sunday",
+        "kickoff_eastern": "13:00",
+        "neutral_site": false
+      },
+      "projected_fg_attempts": 2.12,
+      "projected_xp": 0.86,
+      "projected_points": 7.22,
+      "source": "transparent heuristic (not yet calibrated)",
+      "raw_projected_fg_attempts": 2.12,
+      "raw_projected_points": 7.22,
+      "opp_fg_allowed_pg": 2.4285714285714284,
+      "opp_rz_td_allowed_pct": 0.5942028985507246
+    },
+    {
+      "team": "MIN",
+      "team_name": "Minnesota Vikings",
+      "games": 14,
+      "fg_attempts_pg": 2.4285714285714284,
+      "fg_last3_pg": 2.0,
+      "fg_last5_pg": 1.8,
+      "fg_allowed_pg": 1.8571428571428572,
+      "fg_allowed_last3_pg": 2.0,
+      "rz_trips_pg": 3.2142857142857144,
+      "rz_td_pct": 0.5555555555555556,
+      "rz_allowed_pg": 2.857142857142857,
+      "rz_td_allowed_pct": 0.525,
+      "go_fg_range_pg": 0.6428571428571429,
+      "form": {
+        "kicker": "W.Reichard",
+        "weekly": [
+          {
+            "week": 1,
+            "points": 7.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 4
+          },
+          {
+            "week": 2,
+            "points": 10.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 0
+          },
+          {
+            "week": 3,
+            "points": 16.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 2
+          },
+          {
+            "week": 4,
+            "points": 19.0,
+            "attempts": 5,
+            "fg_made": 5,
+            "xp_made": 0
+          },
+          {
+            "week": 5,
+            "points": 16.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 2
+          },
+          {
+            "week": 7,
+            "points": 12.0,
+            "attempts": 4,
+            "fg_made": 3,
+            "xp_made": 1
+          },
+          {
+            "week": 8,
+            "points": 0.0,
+            "attempts": 1,
+            "fg_made": 0,
+            "xp_made": 1
+          },
+          {
+            "week": 9,
+            "points": 9.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 0
+          },
+          {
+            "week": 10,
+            "points": 12.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 3
+          },
+          {
+            "week": 11,
+            "points": 3.0,
+            "attempts": 3,
+            "fg_made": 1,
+            "xp_made": 1
+          },
+          {
+            "week": 12,
+            "points": 4.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 4
+          },
+          {
+            "week": 13,
+            "points": 13.0,
+            "attempts": 4,
+            "fg_made": 3,
+            "xp_made": 3
+          },
+          {
+            "week": 14,
+            "points": 6.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 1
+          },
+          {
+            "week": 15,
+            "points": 7.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 3
+          }
+        ],
+        "season_points": 134.0,
+        "season_ppg": 9.571428571428571,
+        "last3_ppg": 8.666666666666666,
+        "last5_ppg": 6.6,
+        "median_ppg": 9.5,
+        "robust_ppg": 9.571428571428571,
+        "low_rate": 0.21428571428571427,
+        "high_rate": 0.5,
+        "peak_share": 0.1417910447761194,
+        "fg_made": 29,
+        "fg_attempts": 34,
+        "xp_made": 25,
+        "fg_buckets_made": {
+          "0-39": 10,
+          "40-49": 11,
+          "50+": 8
+        },
+        "fg_buckets_attempts": {
+          "0-39": 10,
+          "40-49": 12,
+          "50+": 12
+        }
+      },
+      "opponent": "WAS",
+      "game_context": {
+        "weather": {
+          "status": "indoor",
+          "summary": "Indoor / roof closed",
+          "flags": []
+        },
+        "team_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "opponent_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "injury_data_error": "ValueError",
+        "venue": "U.S. Bank Stadium",
+        "roof": "dome",
+        "game_date": "2026-12-26",
+        "weekday": "Saturday",
+        "kickoff_eastern": "20:00",
+        "neutral_site": false
+      },
+      "projected_fg_attempts": 2.06,
+      "projected_xp": 2.09,
+      "projected_points": 8.36,
+      "source": "transparent heuristic (not yet calibrated)",
+      "raw_projected_fg_attempts": 2.06,
+      "raw_projected_points": 8.36,
+      "opp_fg_allowed_pg": 2.0,
+      "opp_rz_td_allowed_pct": 0.6727272727272727
+    },
+    {
+      "team": "NE",
+      "team_name": "New England Patriots",
+      "games": 14,
+      "fg_attempts_pg": 1.7142857142857142,
+      "fg_last3_pg": 3.3333333333333335,
+      "fg_last5_pg": 2.2,
+      "fg_allowed_pg": 2.0714285714285716,
+      "fg_allowed_last3_pg": 1.6666666666666667,
+      "rz_trips_pg": 3.7142857142857144,
+      "rz_td_pct": 0.6730769230769231,
+      "rz_allowed_pg": 3.7857142857142856,
+      "rz_td_allowed_pct": 0.6415094339622641,
+      "go_fg_range_pg": 0.42857142857142855,
+      "form": {
+        "kicker": "A.Borregales",
+        "weekly": [
+          {
+            "week": 1,
+            "points": 6.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 1
+          },
+          {
+            "week": 2,
+            "points": 8.0,
+            "attempts": 3,
+            "fg_made": 2,
+            "xp_made": 2
+          },
+          {
+            "week": 3,
+            "points": 6.0,
+            "attempts": 3,
+            "fg_made": 2,
+            "xp_made": 0
+          },
+          {
+            "week": 4,
+            "points": 3.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 3
+          },
+          {
+            "week": 5,
+            "points": 9.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 6
+          },
+          {
+            "week": 6,
+            "points": 8.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 2
+          },
+          {
+            "week": 7,
+            "points": 7.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 3
+          },
+          {
+            "week": 8,
+            "points": 5.0,
+            "attempts": 2,
+            "fg_made": 1,
+            "xp_made": 3
+          },
+          {
+            "week": 9,
+            "points": 3.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 3
+          },
+          {
+            "week": 10,
+            "points": 4.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 1
+          },
+          {
+            "week": 12,
+            "points": 5.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 5
+          },
+          {
+            "week": 13,
+            "points": 17.0,
+            "attempts": 4,
+            "fg_made": 4,
+            "xp_made": 2
+          },
+          {
+            "week": 14,
+            "points": 12.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 0
+          },
+          {
+            "week": 15,
+            "points": 14.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 2
+          }
+        ],
+        "season_points": 107.0,
+        "season_ppg": 7.642857142857143,
+        "last3_ppg": 14.333333333333334,
+        "last5_ppg": 10.4,
+        "median_ppg": 6.5,
+        "robust_ppg": 7.416142857142857,
+        "low_rate": 0.21428571428571427,
+        "high_rate": 0.21428571428571427,
+        "peak_share": 0.1588785046728972,
+        "fg_made": 21,
+        "fg_attempts": 24,
+        "xp_made": 33,
+        "fg_buckets_made": {
+          "0-39": 11,
+          "40-49": 6,
+          "50+": 4
+        },
+        "fg_buckets_attempts": {
+          "0-39": 12,
+          "40-49": 8,
+          "50+": 4
+        }
+      },
+      "opponent": "NYJ",
+      "game_context": {
+        "weather": {
+          "status": "forecast",
+          "summary": "wind up to 6 mph, gusts 11 mph, precip up to 0.00 in/hr, 47\u00b0F",
+          "flags": [],
+          "wind_mph": 6.5,
+          "gust_mph": 11.0,
+          "precip_in_hour": 0.0,
+          "snow_cm": 0.0,
+          "source": "Open-Meteo hourly forecast, local 13:00\u201317:00"
+        },
+        "team_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "opponent_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "injury_data_error": "ValueError",
+        "venue": "MetLife Stadium",
+        "roof": "outdoors",
+        "game_date": "2026-12-27",
+        "weekday": "Sunday",
+        "kickoff_eastern": "13:00",
+        "neutral_site": false
+      },
+      "projected_fg_attempts": 2.34,
+      "projected_xp": 1.79,
+      "projected_points": 8.65,
+      "source": "transparent heuristic (not yet calibrated)",
+      "raw_projected_fg_attempts": 2.34,
+      "raw_projected_points": 8.65,
+      "opp_fg_allowed_pg": 1.5,
+      "opp_rz_td_allowed_pct": 0.6785714285714286
+    },
+    {
+      "team": "NO",
+      "team_name": "New Orleans Saints",
+      "games": 14,
+      "fg_attempts_pg": 1.9285714285714286,
+      "fg_last3_pg": 2.0,
+      "fg_last5_pg": 2.0,
+      "fg_allowed_pg": 2.2857142857142856,
+      "fg_allowed_last3_pg": 2.3333333333333335,
+      "rz_trips_pg": 3.7857142857142856,
+      "rz_td_pct": 0.6792452830188679,
+      "rz_allowed_pg": 4.857142857142857,
+      "rz_td_allowed_pct": 0.6176470588235294,
+      "go_fg_range_pg": 0.42857142857142855,
+      "form": {
+        "kicker": "C.Smyth",
+        "weekly": [
+          {
+            "week": 1,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 2,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 3,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 4,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 5,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 6,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 7,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 9,
+            "points": 11.0,
+            "attempts": 4,
+            "fg_made": 3,
+            "xp_made": 2
+          },
+          {
+            "week": 10,
+            "points": 7.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 2
+          },
+          {
+            "week": 11,
+            "points": 10.0,
+            "attempts": 3,
+            "fg_made": 2,
+            "xp_made": 1
+          },
+          {
+            "week": 12,
+            "points": 3.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 0
+          },
+          {
+            "week": 13,
+            "points": 8.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 2
+          },
+          {
+            "week": 14,
+            "points": 5.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 5
+          },
+          {
+            "week": 15,
+            "points": 7.0,
+            "attempts": 4,
+            "fg_made": 2,
+            "xp_made": 2
+          }
+        ],
+        "season_points": 51.0,
+        "season_ppg": 3.642857142857143,
+        "last3_ppg": 6.666666666666667,
+        "last5_ppg": 6.6,
+        "median_ppg": 1.5,
+        "robust_ppg": 3.084232142857143,
+        "low_rate": 0.5714285714285714,
+        "high_rate": 0.14285714285714285,
+        "peak_share": 0.21568627450980393,
+        "fg_made": 11,
+        "fg_attempts": 15,
+        "xp_made": 14,
+        "fg_buckets_made": {
+          "0-39": 6,
+          "40-49": 2,
+          "50+": 3
+        },
+        "fg_buckets_attempts": {
+          "0-39": 7,
+          "40-49": 3,
+          "50+": 5
+        }
+      },
+      "opponent": "ARI",
+      "game_context": {
+        "weather": {
+          "status": "indoor",
+          "summary": "Indoor / roof closed",
+          "flags": []
+        },
+        "team_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "opponent_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "injury_data_error": "ValueError",
+        "venue": "Caesars Superdome",
+        "roof": "dome",
+        "game_date": "2026-12-27",
+        "weekday": "Sunday",
+        "kickoff_eastern": "13:00",
+        "neutral_site": false
+      },
+      "projected_fg_attempts": 1.92,
+      "projected_xp": 2.1,
+      "projected_points": 7.52,
+      "source": "transparent heuristic (not yet calibrated)",
+      "raw_projected_fg_attempts": 1.92,
+      "raw_projected_points": 7.52,
+      "opp_fg_allowed_pg": 1.7857142857142858,
+      "opp_rz_td_allowed_pct": 0.6956521739130435
+    },
+    {
+      "team": "NYG",
+      "team_name": "New York Giants",
+      "games": 14,
+      "fg_attempts_pg": 2.357142857142857,
+      "fg_last3_pg": 1.3333333333333333,
+      "fg_last5_pg": 2.0,
+      "fg_allowed_pg": 1.7142857142857142,
+      "fg_allowed_last3_pg": 1.6666666666666667,
+      "rz_trips_pg": 3.5714285714285716,
+      "rz_td_pct": 0.64,
+      "rz_allowed_pg": 4.0,
+      "rz_td_allowed_pct": 0.6785714285714286,
+      "go_fg_range_pg": 0.7142857142857143,
+      "form": {
+        "kicker": "B.Sauls",
+        "weekly": [
+          {
+            "week": 1,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 2,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 3,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 4,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 5,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 6,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 7,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 9,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 10,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 11,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 12,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 13,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 14,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 15,
+            "points": 2.0,
+            "attempts": 1,
+            "fg_made": 0,
+            "xp_made": 3
+          }
+        ],
+        "season_points": 2.0,
+        "season_ppg": 0.14285714285714285,
+        "last3_ppg": 0.6666666666666666,
+        "last5_ppg": 0.4,
+        "median_ppg": 0.0,
+        "robust_ppg": 0.14285714285714285,
+        "low_rate": 1.0,
+        "high_rate": 0.0,
+        "peak_share": 1.0,
+        "fg_made": 0,
+        "fg_attempts": 1,
+        "xp_made": 3,
+        "fg_buckets_made": {
+          "0-39": 0,
+          "40-49": 0,
+          "50+": 0
+        },
+        "fg_buckets_attempts": {
+          "0-39": 0,
+          "40-49": 1,
+          "50+": 0
+        }
+      },
+      "opponent": "DET",
+      "game_context": {
+        "weather": {
+          "status": "indoor",
+          "summary": "Indoor / roof closed",
+          "flags": []
+        },
+        "team_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "opponent_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "injury_data_error": "ValueError",
+        "venue": "Ford Field",
+        "roof": "dome",
+        "game_date": "2026-12-28",
+        "weekday": "Monday",
+        "kickoff_eastern": "20:15",
+        "neutral_site": false
+      },
+      "projected_fg_attempts": 1.45,
+      "projected_xp": 0.65,
+      "projected_points": 4.78,
+      "source": "transparent heuristic (not yet calibrated)",
+      "raw_projected_fg_attempts": 1.45,
+      "raw_projected_points": 4.78,
+      "opp_fg_allowed_pg": 1.3571428571428572,
+      "opp_rz_td_allowed_pct": 0.7017543859649122
+    },
+    {
+      "team": "NYJ",
+      "team_name": "New York Jets",
+      "games": 14,
+      "fg_attempts_pg": 3.0,
+      "fg_last3_pg": 4.0,
+      "fg_last5_pg": 3.6,
+      "fg_allowed_pg": 1.5,
+      "fg_allowed_last3_pg": 2.0,
+      "rz_trips_pg": 4.0,
+      "rz_td_pct": 0.48214285714285715,
+      "rz_allowed_pg": 4.0,
+      "rz_td_allowed_pct": 0.6785714285714286,
+      "go_fg_range_pg": 0.6428571428571429,
+      "form": {
+        "kicker": "J.Sanders",
+        "weekly": [
+          {
+            "week": 1,
+            "points": 14.0,
+            "attempts": 4,
+            "fg_made": 3,
+            "xp_made": 2
+          },
+          {
+            "week": 2,
+            "points": 5.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 2
+          },
+          {
+            "week": 3,
+            "points": 5.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 1
+          },
+          {
+            "week": 4,
+            "points": 6.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 0
+          },
+          {
+            "week": 5,
+            "points": 7.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 2
+          },
+          {
+            "week": 6,
+            "points": 15.0,
+            "attempts": 4,
+            "fg_made": 4,
+            "xp_made": 1
+          },
+          {
+            "week": 7,
+            "points": 4.0,
+            "attempts": 2,
+            "fg_made": 1,
+            "xp_made": 2
+          },
+          {
+            "week": 8,
+            "points": 15.0,
+            "attempts": 4,
+            "fg_made": 4,
+            "xp_made": 3
+          },
+          {
+            "week": 9,
+            "points": 15.0,
+            "attempts": 5,
+            "fg_made": 4,
+            "xp_made": 0
+          },
+          {
+            "week": 10,
+            "points": 14.0,
+            "attempts": 4,
+            "fg_made": 4,
+            "xp_made": 0
+          },
+          {
+            "week": 11,
+            "points": 11.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 3
+          },
+          {
+            "week": 12,
+            "points": 11.0,
+            "attempts": 4,
+            "fg_made": 3,
+            "xp_made": 2
+          },
+          {
+            "week": 14,
+            "points": 18.0,
+            "attempts": 6,
+            "fg_made": 5,
+            "xp_made": 1
+          },
+          {
+            "week": 15,
+            "points": 9.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 3
+          }
+        ],
+        "season_points": 149.0,
+        "season_ppg": 10.642857142857142,
+        "last3_ppg": 12.666666666666666,
+        "last5_ppg": 12.6,
+        "median_ppg": 11.0,
+        "robust_ppg": 10.642857142857142,
+        "low_rate": 0.07142857142857142,
+        "high_rate": 0.5714285714285714,
+        "peak_share": 0.12080536912751678,
+        "fg_made": 37,
+        "fg_attempts": 42,
+        "xp_made": 22,
+        "fg_buckets_made": {
+          "0-39": 22,
+          "40-49": 9,
+          "50+": 6
+        },
+        "fg_buckets_attempts": {
+          "0-39": 22,
+          "40-49": 11,
+          "50+": 9
+        }
+      },
+      "opponent": "NE",
+      "game_context": {
+        "weather": {
+          "status": "forecast",
+          "summary": "wind up to 6 mph, gusts 11 mph, precip up to 0.00 in/hr, 47\u00b0F",
+          "flags": [],
+          "wind_mph": 6.5,
+          "gust_mph": 11.0,
+          "precip_in_hour": 0.0,
+          "snow_cm": 0.0,
+          "source": "Open-Meteo hourly forecast, local 13:00\u201317:00"
+        },
+        "team_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "opponent_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "injury_data_error": "ValueError",
+        "venue": "MetLife Stadium",
+        "roof": "outdoors",
+        "game_date": "2026-12-27",
+        "weekday": "Sunday",
+        "kickoff_eastern": "13:00",
+        "neutral_site": false
+      },
+      "projected_fg_attempts": 2.89,
+      "projected_xp": 1.81,
+      "projected_points": 10.39,
+      "source": "transparent heuristic (not yet calibrated)",
+      "raw_projected_fg_attempts": 2.89,
+      "raw_projected_points": 10.39,
+      "opp_fg_allowed_pg": 2.0714285714285716,
+      "opp_rz_td_allowed_pct": 0.6415094339622641
+    },
+    {
+      "team": "PHI",
+      "team_name": "Philadelphia Eagles",
+      "games": 14,
+      "fg_attempts_pg": 1.1428571428571428,
+      "fg_last3_pg": 0.6666666666666666,
+      "fg_last5_pg": 1.6,
+      "fg_allowed_pg": 2.9285714285714284,
+      "fg_allowed_last3_pg": 4.0,
+      "rz_trips_pg": 2.9285714285714284,
+      "rz_td_pct": 0.7073170731707317,
+      "rz_allowed_pg": 4.428571428571429,
+      "rz_td_allowed_pct": 0.6129032258064516,
+      "go_fg_range_pg": 0.5,
+      "form": {
+        "kicker": "J.Elliott",
+        "weekly": [
+          {
+            "week": 1,
+            "points": 6.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 3
+          },
+          {
+            "week": 2,
+            "points": 8.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 3
+          },
+          {
+            "week": 3,
+            "points": 1.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 1
+          },
+          {
+            "week": 4,
+            "points": 10.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 2
+          },
+          {
+            "week": 5,
+            "points": 6.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 2
+          },
+          {
+            "week": 6,
+            "points": 2.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 2
+          },
+          {
+            "week": 7,
+            "points": 3.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 3
+          },
+          {
+            "week": 8,
+            "points": 4.0,
+            "attempts": 2,
+            "fg_made": 1,
+            "xp_made": 1
+          },
+          {
+            "week": 9,
+            "points": 4.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 0
+          },
+          {
+            "week": 11,
+            "points": 18.0,
+            "attempts": 4,
+            "fg_made": 4,
+            "xp_made": 1
+          },
+          {
+            "week": 12,
+            "points": 12.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 3
+          },
+          {
+            "week": 13,
+            "points": 8.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 5
+          },
+          {
+            "week": 14,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 15,
+            "points": 5.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 2
+          }
+        ],
+        "season_points": 87.0,
+        "season_ppg": 6.214285714285714,
+        "last3_ppg": 4.333333333333333,
+        "last5_ppg": 8.6,
+        "median_ppg": 5.5,
+        "robust_ppg": 5.983303571428571,
+        "low_rate": 0.42857142857142855,
+        "high_rate": 0.21428571428571427,
+        "peak_share": 0.20689655172413793,
+        "fg_made": 15,
+        "fg_attempts": 16,
+        "xp_made": 28,
+        "fg_buckets_made": {
+          "0-39": 5,
+          "40-49": 5,
+          "50+": 5
+        },
+        "fg_buckets_attempts": {
+          "0-39": 5,
+          "40-49": 6,
+          "50+": 5
+        }
+      },
+      "opponent": "HOU",
+      "game_context": {
+        "weather": {
+          "status": "forecast",
+          "summary": "wind up to 11 mph, gusts 23 mph, precip up to 0.06 in/hr, 52\u00b0F",
+          "flags": [],
+          "wind_mph": 11.3,
+          "gust_mph": 23.3,
+          "precip_in_hour": 0.055,
+          "snow_cm": 0.0,
+          "source": "Open-Meteo hourly forecast, local 20:00\u201324:00"
+        },
+        "team_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "opponent_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "injury_data_error": "ValueError",
+        "venue": "Lincoln Financial Field",
+        "roof": "outdoors",
+        "game_date": "2026-12-24",
+        "weekday": "Thursday",
+        "kickoff_eastern": "20:15",
+        "neutral_site": false
+      },
+      "projected_fg_attempts": 1.57,
+      "projected_xp": 2.18,
+      "projected_points": 7.03,
+      "source": "transparent heuristic (not yet calibrated)",
+      "raw_projected_fg_attempts": 1.57,
+      "raw_projected_points": 7.03,
+      "opp_fg_allowed_pg": 2.7142857142857144,
+      "opp_rz_td_allowed_pct": 0.5686274509803921
+    },
+    {
+      "team": "PIT",
+      "team_name": "Pittsburgh Steelers",
+      "games": 14,
+      "fg_attempts_pg": 2.5714285714285716,
+      "fg_last3_pg": 2.3333333333333335,
+      "fg_last5_pg": 2.4,
+      "fg_allowed_pg": 2.7142857142857144,
+      "fg_allowed_last3_pg": 2.0,
+      "rz_trips_pg": 3.4285714285714284,
+      "rz_td_pct": 0.4791666666666667,
+      "rz_allowed_pg": 2.9285714285714284,
+      "rz_td_allowed_pct": 0.5365853658536586,
+      "go_fg_range_pg": 0.35714285714285715,
+      "form": {
+        "kicker": "M.Badgley",
+        "weekly": [
+          {
+            "week": 1,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 2,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 3,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 4,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 5,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 6,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 7,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 8,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 10,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 11,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 12,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 13,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 14,
+            "points": 0.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 0
+          },
+          {
+            "week": 15,
+            "points": 7.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 1
+          }
+        ],
+        "season_points": 7.0,
+        "season_ppg": 0.5,
+        "last3_ppg": 2.3333333333333335,
+        "last5_ppg": 1.4,
+        "median_ppg": 0.0,
+        "robust_ppg": 0.35714285714285715,
+        "low_rate": 0.9285714285714286,
+        "high_rate": 0.0,
+        "peak_share": 1.0,
+        "fg_made": 2,
+        "fg_attempts": 2,
+        "xp_made": 1,
+        "fg_buckets_made": {
+          "0-39": 2,
+          "40-49": 0,
+          "50+": 0
+        },
+        "fg_buckets_attempts": {
+          "0-39": 2,
+          "40-49": 0,
+          "50+": 0
+        }
+      },
+      "opponent": "CAR",
+      "game_context": {
+        "weather": {
+          "status": "forecast",
+          "summary": "wind up to 5 mph, gusts 17 mph, precip up to 0.01 in/hr, 37\u00b0F",
+          "flags": [],
+          "wind_mph": 4.7,
+          "gust_mph": 17.0,
+          "precip_in_hour": 0.012,
+          "snow_cm": 0.0,
+          "source": "Open-Meteo hourly forecast, local 13:00\u201317:00"
+        },
+        "team_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "opponent_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "injury_data_error": "ValueError",
+        "venue": "Acrisure Stadium",
+        "roof": "outdoors",
+        "game_date": "2026-12-27",
+        "weekday": "Sunday",
+        "kickoff_eastern": "13:00",
+        "neutral_site": false
+      },
+      "projected_fg_attempts": 2.14,
+      "projected_xp": 0.22,
+      "projected_points": 6.42,
+      "source": "transparent heuristic (not yet calibrated)",
+      "raw_projected_fg_attempts": 2.14,
+      "raw_projected_points": 6.42,
+      "opp_fg_allowed_pg": 1.6428571428571428,
+      "opp_rz_td_allowed_pct": 0.7413793103448276
+    },
+    {
+      "team": "SEA",
+      "team_name": "Seattle Seahawks",
+      "games": 14,
+      "fg_attempts_pg": 2.0,
+      "fg_last3_pg": 2.6666666666666665,
+      "fg_last5_pg": 2.0,
+      "fg_allowed_pg": 1.7142857142857142,
+      "fg_allowed_last3_pg": 1.3333333333333333,
+      "rz_trips_pg": 4.357142857142857,
+      "rz_td_pct": 0.6229508196721312,
+      "rz_allowed_pg": 2.7857142857142856,
+      "rz_td_allowed_pct": 0.5897435897435898,
+      "go_fg_range_pg": 0.21428571428571427,
+      "form": {
+        "kicker": "J.Myers",
+        "weekly": [
+          {
+            "week": 1,
+            "points": 7.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 1
+          },
+          {
+            "week": 2,
+            "points": 7.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 4
+          },
+          {
+            "week": 3,
+            "points": 9.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 4
+          },
+          {
+            "week": 4,
+            "points": 6.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 3
+          },
+          {
+            "week": 5,
+            "points": 23.0,
+            "attempts": 5,
+            "fg_made": 5,
+            "xp_made": 2
+          },
+          {
+            "week": 6,
+            "points": 7.0,
+            "attempts": 3,
+            "fg_made": 2,
+            "xp_made": 0
+          },
+          {
+            "week": 7,
+            "points": 8.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 2
+          },
+          {
+            "week": 8,
+            "points": 2.0,
+            "attempts": 2,
+            "fg_made": 1,
+            "xp_made": 0
+          },
+          {
+            "week": 9,
+            "points": 6.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 2
+          },
+          {
+            "week": 10,
+            "points": 2.0,
+            "attempts": 1,
+            "fg_made": 0,
+            "xp_made": 3
+          },
+          {
+            "week": 12,
+            "points": 6.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 2
+          },
+          {
+            "week": 13,
+            "points": 13.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 3
+          },
+          {
+            "week": 14,
+            "points": 8.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 5
+          },
+          {
+            "week": 15,
+            "points": 15.0,
+            "attempts": 4,
+            "fg_made": 4,
+            "xp_made": 1
+          }
+        ],
+        "season_points": 119.0,
+        "season_ppg": 8.5,
+        "last3_ppg": 12.0,
+        "last5_ppg": 8.8,
+        "median_ppg": 7.0,
+        "robust_ppg": 7.428571428571429,
+        "low_rate": 0.14285714285714285,
+        "high_rate": 0.21428571428571427,
+        "peak_share": 0.19327731092436976,
+        "fg_made": 25,
+        "fg_attempts": 28,
+        "xp_made": 32,
+        "fg_buckets_made": {
+          "0-39": 13,
+          "40-49": 9,
+          "50+": 3
+        },
+        "fg_buckets_attempts": {
+          "0-39": 14,
+          "40-49": 11,
+          "50+": 3
+        }
+      },
+      "opponent": "LA",
+      "game_context": {
+        "weather": {
+          "status": "forecast",
+          "summary": "wind up to 11 mph, gusts 23 mph, precip up to 0.00 in/hr, 43\u00b0F",
+          "flags": [],
+          "wind_mph": 10.6,
+          "gust_mph": 22.6,
+          "precip_in_hour": 0.0,
+          "snow_cm": 0.0,
+          "source": "Open-Meteo hourly forecast, local 17:00\u201321:00"
+        },
+        "team_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "opponent_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "injury_data_error": "ValueError",
+        "venue": "Lumen Field",
+        "roof": "outdoors",
+        "game_date": "2026-12-25",
+        "weekday": "Friday",
+        "kickoff_eastern": "20:15",
+        "neutral_site": false
+      },
+      "projected_fg_attempts": 2.54,
+      "projected_xp": 2.68,
+      "projected_points": 10.16,
+      "source": "transparent heuristic (not yet calibrated)",
+      "raw_projected_fg_attempts": 2.54,
+      "raw_projected_points": 10.16,
+      "opp_fg_allowed_pg": 2.7142857142857144,
+      "opp_rz_td_allowed_pct": 0.5227272727272727
+    },
+    {
+      "team": "SF",
+      "team_name": "San Francisco 49ers",
+      "games": 14,
+      "fg_attempts_pg": 1.5714285714285714,
+      "fg_last3_pg": 2.6666666666666665,
+      "fg_last5_pg": 2.2,
+      "fg_allowed_pg": 2.2142857142857144,
+      "fg_allowed_last3_pg": 2.0,
+      "rz_trips_pg": 4.571428571428571,
+      "rz_td_pct": 0.8125,
+      "rz_allowed_pg": 3.4285714285714284,
+      "rz_td_allowed_pct": 0.5833333333333334,
+      "go_fg_range_pg": 0.42857142857142855,
+      "form": {
+        "kicker": "E.Pineiro",
+        "weekly": [
+          {
+            "week": 1,
+            "points": 10.0,
+            "attempts": 3,
+            "fg_made": 2,
+            "xp_made": 3
+          },
+          {
+            "week": 2,
+            "points": 5.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 5
+          },
+          {
+            "week": 3,
+            "points": 8.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 3
+          },
+          {
+            "week": 4,
+            "points": 5.0,
+            "attempts": 2,
+            "fg_made": 1,
+            "xp_made": 3
+          },
+          {
+            "week": 5,
+            "points": 6.0,
+            "attempts": 2,
+            "fg_made": 1,
+            "xp_made": 3
+          },
+          {
+            "week": 6,
+            "points": 5.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 2
+          },
+          {
+            "week": 7,
+            "points": 2.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 2
+          },
+          {
+            "week": 9,
+            "points": 8.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 5
+          },
+          {
+            "week": 10,
+            "points": 8.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 5
+          },
+          {
+            "week": 11,
+            "points": 5.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 5
+          },
+          {
+            "week": 12,
+            "points": 7.0,
+            "attempts": 3,
+            "fg_made": 2,
+            "xp_made": 2
+          },
+          {
+            "week": 13,
+            "points": 9.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 3
+          },
+          {
+            "week": 14,
+            "points": 11.0,
+            "attempts": 3,
+            "fg_made": 2,
+            "xp_made": 3
+          },
+          {
+            "week": 15,
+            "points": 5.0,
+            "attempts": 3,
+            "fg_made": 1,
+            "xp_made": 4
+          }
+        ],
+        "season_points": 94.0,
+        "season_ppg": 6.714285714285714,
+        "last3_ppg": 8.333333333333334,
+        "last5_ppg": 7.4,
+        "median_ppg": 6.5,
+        "robust_ppg": 6.714285714285714,
+        "low_rate": 0.07142857142857142,
+        "high_rate": 0.14285714285714285,
+        "peak_share": 0.11702127659574468,
+        "fg_made": 15,
+        "fg_attempts": 22,
+        "xp_made": 48,
+        "fg_buckets_made": {
+          "0-39": 10,
+          "40-49": 2,
+          "50+": 3
+        },
+        "fg_buckets_attempts": {
+          "0-39": 10,
+          "40-49": 4,
+          "50+": 8
+        }
+      },
+      "opponent": "KC",
+      "game_context": {
+        "weather": {
+          "status": "forecast",
+          "summary": "wind up to 12 mph, gusts 23 mph, precip up to 0.00 in/hr, 41\u00b0F",
+          "flags": [],
+          "wind_mph": 11.8,
+          "gust_mph": 22.8,
+          "precip_in_hour": 0.0,
+          "snow_cm": 0.0,
+          "source": "Open-Meteo hourly forecast, local 15:00\u201319:00"
+        },
+        "team_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "opponent_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "injury_data_error": "ValueError",
+        "venue": "GEHA Field at Arrowhead Stadium",
+        "roof": "outdoors",
+        "game_date": "2026-12-27",
+        "weekday": "Sunday",
+        "kickoff_eastern": "16:25",
+        "neutral_site": false
+      },
+      "projected_fg_attempts": 2.4,
+      "projected_xp": 3.38,
+      "projected_points": 9.93,
+      "source": "transparent heuristic (not yet calibrated)",
+      "raw_projected_fg_attempts": 2.4,
+      "raw_projected_points": 9.93,
+      "opp_fg_allowed_pg": 2.2857142857142856,
+      "opp_rz_td_allowed_pct": 0.47619047619047616
+    },
+    {
+      "team": "TB",
+      "team_name": "Tampa Bay Buccaneers",
+      "games": 14,
+      "fg_attempts_pg": 2.0,
+      "fg_last3_pg": 1.3333333333333333,
+      "fg_last5_pg": 1.2,
+      "fg_allowed_pg": 2.2857142857142856,
+      "fg_allowed_last3_pg": 3.0,
+      "rz_trips_pg": 3.7857142857142856,
+      "rz_td_pct": 0.5849056603773585,
+      "rz_allowed_pg": 3.642857142857143,
+      "rz_td_allowed_pct": 0.6274509803921569,
+      "go_fg_range_pg": 0.5,
+      "form": {
+        "kicker": "C.McLaughlin",
+        "weekly": [
+          {
+            "week": 1,
+            "points": 11.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 3
+          },
+          {
+            "week": 2,
+            "points": 16.0,
+            "attempts": 4,
+            "fg_made": 4,
+            "xp_made": 1
+          },
+          {
+            "week": 3,
+            "points": 12.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 1
+          },
+          {
+            "week": 4,
+            "points": 2.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 2
+          },
+          {
+            "week": 5,
+            "points": 7.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 3
+          },
+          {
+            "week": 6,
+            "points": 17.0,
+            "attempts": 4,
+            "fg_made": 4,
+            "xp_made": 1
+          },
+          {
+            "week": 7,
+            "points": 12.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 5
+          },
+          {
+            "week": 8,
+            "points": 12.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 1
+          },
+          {
+            "week": 9,
+            "points": 10.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 1
+          },
+          {
+            "week": 11,
+            "points": 3.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 3
+          },
+          {
+            "week": 12,
+            "points": 0.0,
+            "attempts": 2,
+            "fg_made": 0,
+            "xp_made": 2
+          },
+          {
+            "week": 13,
+            "points": 10.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 2
+          },
+          {
+            "week": 14,
+            "points": 3.0,
+            "attempts": 0,
+            "fg_made": 0,
+            "xp_made": 3
+          },
+          {
+            "week": 15,
+            "points": 10.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 2
+          }
+        ],
+        "season_points": 125.0,
+        "season_ppg": 8.928571428571429,
+        "last3_ppg": 7.666666666666667,
+        "last5_ppg": 5.2,
+        "median_ppg": 10.0,
+        "robust_ppg": 8.980982142857142,
+        "low_rate": 0.2857142857142857,
+        "high_rate": 0.6428571428571429,
+        "peak_share": 0.136,
+        "fg_made": 26,
+        "fg_attempts": 28,
+        "xp_made": 30,
+        "fg_buckets_made": {
+          "0-39": 12,
+          "40-49": 9,
+          "50+": 5
+        },
+        "fg_buckets_attempts": {
+          "0-39": 12,
+          "40-49": 10,
+          "50+": 6
+        }
+      },
+      "opponent": "ATL",
+      "game_context": {
+        "weather": {
+          "status": "roof_unknown",
+          "summary": "Roof state not verified",
+          "flags": []
+        },
+        "team_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "opponent_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "injury_data_error": "ValueError",
+        "venue": "Mercedes-Benz Stadium",
+        "roof": "nan",
+        "game_date": "2026-12-27",
+        "weekday": "Sunday",
+        "kickoff_eastern": "13:00",
+        "neutral_site": false
+      },
+      "projected_fg_attempts": 1.66,
+      "projected_xp": 2.25,
+      "projected_points": 7.35,
+      "source": "transparent heuristic (not yet calibrated)",
+      "raw_projected_fg_attempts": 1.66,
+      "raw_projected_points": 7.35,
+      "opp_fg_allowed_pg": 1.7142857142857142,
+      "opp_rz_td_allowed_pct": 0.6964285714285714
+    },
+    {
+      "team": "TEN",
+      "team_name": "Tennessee Titans",
+      "games": 14,
+      "fg_attempts_pg": 1.9285714285714286,
+      "fg_last3_pg": 1.6666666666666667,
+      "fg_last5_pg": 2.2,
+      "fg_allowed_pg": 2.2142857142857144,
+      "fg_allowed_last3_pg": 1.0,
+      "rz_trips_pg": 3.5,
+      "rz_td_pct": 0.5918367346938775,
+      "rz_allowed_pg": 4.5,
+      "rz_td_allowed_pct": 0.6984126984126984,
+      "go_fg_range_pg": 0.2857142857142857,
+      "form": {
+        "kicker": "J.Slye",
+        "weekly": [
+          {
+            "week": 1,
+            "points": 5.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 1
+          },
+          {
+            "week": 2,
+            "points": 8.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 2
+          },
+          {
+            "week": 3,
+            "points": 0.0,
+            "attempts": 1,
+            "fg_made": 0,
+            "xp_made": 1
+          },
+          {
+            "week": 4,
+            "points": 4.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 1
+          },
+          {
+            "week": 5,
+            "points": 3.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 0
+          },
+          {
+            "week": 6,
+            "points": 18.0,
+            "attempts": 4,
+            "fg_made": 4,
+            "xp_made": 2
+          },
+          {
+            "week": 7,
+            "points": 6.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 3
+          },
+          {
+            "week": 8,
+            "points": 9.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 2
+          },
+          {
+            "week": 10,
+            "points": 17.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 2
+          },
+          {
+            "week": 11,
+            "points": 13.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 3
+          },
+          {
+            "week": 12,
+            "points": 8.0,
+            "attempts": 3,
+            "fg_made": 2,
+            "xp_made": 2
+          },
+          {
+            "week": 13,
+            "points": 9.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 3
+          },
+          {
+            "week": 14,
+            "points": 6.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 3
+          },
+          {
+            "week": 15,
+            "points": 8.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 2
+          }
+        ],
+        "season_points": 114.0,
+        "season_ppg": 8.142857142857142,
+        "last3_ppg": 7.666666666666667,
+        "last5_ppg": 8.8,
+        "median_ppg": 8.0,
+        "robust_ppg": 8.090446428571429,
+        "low_rate": 0.21428571428571427,
+        "high_rate": 0.21428571428571427,
+        "peak_share": 0.15789473684210525,
+        "fg_made": 25,
+        "fg_attempts": 27,
+        "xp_made": 27,
+        "fg_buckets_made": {
+          "0-39": 15,
+          "40-49": 6,
+          "50+": 4
+        },
+        "fg_buckets_attempts": {
+          "0-39": 15,
+          "40-49": 7,
+          "50+": 5
+        }
+      },
+      "opponent": "LV",
+      "game_context": {
+        "weather": {
+          "status": "indoor",
+          "summary": "Indoor / roof closed",
+          "flags": []
+        },
+        "team_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "opponent_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "injury_data_error": "ValueError",
+        "venue": "Allegiant Stadium",
+        "roof": "dome",
+        "game_date": "2026-12-27",
+        "weekday": "Sunday",
+        "kickoff_eastern": "16:05",
+        "neutral_site": false
+      },
+      "projected_fg_attempts": 1.49,
+      "projected_xp": 2.33,
+      "projected_points": 6.81,
+      "source": "transparent heuristic (not yet calibrated)",
+      "raw_projected_fg_attempts": 1.49,
+      "raw_projected_points": 6.81,
+      "opp_fg_allowed_pg": 1.4285714285714286,
+      "opp_rz_td_allowed_pct": 0.7205882352941176
+    },
+    {
+      "team": "WAS",
+      "team_name": "Washington Commanders",
+      "games": 14,
+      "fg_attempts_pg": 2.4285714285714284,
+      "fg_last3_pg": 2.0,
+      "fg_last5_pg": 2.8,
+      "fg_allowed_pg": 2.0,
+      "fg_allowed_last3_pg": 2.0,
+      "rz_trips_pg": 3.4285714285714284,
+      "rz_td_pct": 0.6041666666666666,
+      "rz_allowed_pg": 3.9285714285714284,
+      "rz_td_allowed_pct": 0.6727272727272727,
+      "go_fg_range_pg": 0.5,
+      "form": {
+        "kicker": "D.Stevens",
+        "weekly": [
+          {
+            "week": 1,
+            "points": 5.0,
+            "attempts": 2,
+            "fg_made": 1,
+            "xp_made": 1
+          },
+          {
+            "week": 2,
+            "points": 8.0,
+            "attempts": 3,
+            "fg_made": 2,
+            "xp_made": 2
+          },
+          {
+            "week": 3,
+            "points": 11.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 3
+          },
+          {
+            "week": 4,
+            "points": 7.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 1
+          },
+          {
+            "week": 5,
+            "points": 8.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 1
+          },
+          {
+            "week": 6,
+            "points": 7.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 2
+          },
+          {
+            "week": 8,
+            "points": 15.0,
+            "attempts": 5,
+            "fg_made": 4,
+            "xp_made": 1
+          },
+          {
+            "week": 9,
+            "points": 8.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 1
+          },
+          {
+            "week": 10,
+            "points": 7.0,
+            "attempts": 1,
+            "fg_made": 1,
+            "xp_made": 3
+          },
+          {
+            "week": 11,
+            "points": 18.0,
+            "attempts": 5,
+            "fg_made": 5,
+            "xp_made": 1
+          },
+          {
+            "week": 12,
+            "points": 12.0,
+            "attempts": 3,
+            "fg_made": 2,
+            "xp_made": 3
+          },
+          {
+            "week": 13,
+            "points": 10.0,
+            "attempts": 2,
+            "fg_made": 2,
+            "xp_made": 2
+          },
+          {
+            "week": 14,
+            "points": 10.0,
+            "attempts": 3,
+            "fg_made": 3,
+            "xp_made": 1
+          },
+          {
+            "week": 15,
+            "points": 2.0,
+            "attempts": 1,
+            "fg_made": 0,
+            "xp_made": 3
+          }
+        ],
+        "season_points": 128.0,
+        "season_ppg": 9.142857142857142,
+        "last3_ppg": 7.333333333333333,
+        "last5_ppg": 10.4,
+        "median_ppg": 8.0,
+        "robust_ppg": 8.958071428571428,
+        "low_rate": 0.07142857142857142,
+        "high_rate": 0.42857142857142855,
+        "peak_share": 0.140625,
+        "fg_made": 29,
+        "fg_attempts": 34,
+        "xp_made": 25,
+        "fg_buckets_made": {
+          "0-39": 14,
+          "40-49": 9,
+          "50+": 6
+        },
+        "fg_buckets_attempts": {
+          "0-39": 15,
+          "40-49": 9,
+          "50+": 10
+        }
+      },
+      "opponent": "MIN",
+      "game_context": {
+        "weather": {
+          "status": "indoor",
+          "summary": "Indoor / roof closed",
+          "flags": []
+        },
+        "team_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "opponent_injuries": {
+          "status": "unavailable",
+          "flags": [],
+          "summary": "Injury feed unavailable"
+        },
+        "injury_data_error": "ValueError",
+        "venue": "U.S. Bank Stadium",
+        "roof": "dome",
+        "game_date": "2026-12-26",
+        "weekday": "Saturday",
+        "kickoff_eastern": "20:00",
+        "neutral_site": false
+      },
+      "projected_fg_attempts": 2.07,
+      "projected_xp": 1.9,
+      "projected_points": 8.03,
+      "source": "transparent heuristic (not yet calibrated)",
+      "raw_projected_fg_attempts": 2.07,
+      "raw_projected_points": 8.03,
+      "opp_fg_allowed_pg": 1.8571428571428572,
+      "opp_rz_td_allowed_pct": 0.525
+    }
+  ]
+}
