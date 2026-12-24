@@ -4,6 +4,7 @@
   "notified": [
     "HOU@PHI|weather|gust|medium",
     "HOU@PHI|weather|rain|high",
+    "HOU@PHI|weather|rain|medium",
     "HOU@PHI|weather|wind|medium",
     "SF@KC|weather|gust|medium"
   ]
