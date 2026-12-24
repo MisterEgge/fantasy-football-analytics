@@ -1,0 +1,10 @@
+{
+  "season": 2026,
+  "week": 16,
+  "notified": [
+    "HOU@PHI|weather|gust|medium",
+    "HOU@PHI|weather|rain|high",
+    "HOU@PHI|weather|wind|medium",
+    "SF@KC|weather|gust|medium"
+  ]
+}
